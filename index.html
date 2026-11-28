@@ -1,0 +1,1281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Anika · Medical Sciences at Western</title>
+<meta name="description" content="Anika, Medical Sciences student at Western University. Neuroscience, AI in healthcare, a robotic hand, and Ani Krafts.">
+<meta name="theme-color" content="#FFFBF9">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Anika · Medical Sciences at Western">
+<meta property="og:description" content="Neuroscience, AI × Healthcare research, a muscle-controlled robotic hand, and Ani Krafts.">
+<meta property="og:image" content="https://PS12007.github.io/anika-portfolio/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-20 -20 40 40'%3E%3Cg fill='%23ECB7B3'%3E%3Cellipse cy='-9' rx='7' ry='9'/%3E%3Cellipse cy='-9' rx='7' ry='9' transform='rotate(72)'/%3E%3Cellipse cy='-9' rx='7' ry='9' transform='rotate(144)'/%3E%3Cellipse cy='-9' rx='7' ry='9' transform='rotate(216)'/%3E%3Cellipse cy='-9' rx='7' ry='9' transform='rotate(288)'/%3E%3C/g%3E%3Ccircle r='5' fill='%23A4B8AC'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Caveat:wght@500;600;700&display=swap">
+<style>
+/* =====================================================================
+   Tea Garden palette: #F4DDD5 blush · #ECB7B3 rose · #8E929B slate · #A4B8AC sage · #DCE1DA mist
+   The *ink colours are deeper versions of the same hues so small text stays readable.
+   ===================================================================== */
+:root{
+  --blush:#F4DDD5; --rose:#ECB7B3; --slate:#8E929B; --sage:#A4B8AC; --mist:#DCE1DA;
+  --bg:#FFFBF9; --alt:#F2F5F1; --card:#FFFFFF;
+  --rose-soft:#FCEFEA; --sage-soft:#EDF2EE; --mist-soft:#F4F6F3;
+  --roseink:#A65F5A; --roseshadow:#D99D98; --sageink:#55705F; --sageshadow:#86A090;
+  --leaf1:#8EA997; --leaf2:#A4B8AC; --leaf3:#759380; --butter:#F6DFAE;
+  --ink:#474A52; --muted:#6A6E77; --line:#F0E3DD;
+  --shadow:0 16px 34px -20px rgba(142,146,155,.6);
+  --round:'Fredoka','Quicksand',system-ui,sans-serif;
+  --body:'Nunito',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --hand:'Caveat','Bradley Hand',cursive;
+  --spring:cubic-bezier(.34,1.56,.64,1);
+  --ease:cubic-bezier(.22,.8,.3,1);
+  color-scheme:light;
+}
+:root[data-world="creative"]{--bg:#FFF8F5;--alt:#FCEDE8}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:150px}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.7 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden;transition:background-color .6s var(--ease)}
+h1,h2,h3,h4,p,figure,ul,ol,blockquote{margin:0}
+ul,ol{padding:0;list-style:none}
+img{max-width:100%}
+a{color:var(--roseink)}
+button{font:inherit;color:inherit;cursor:pointer}
+[hidden]{display:none!important}
+::selection{background:var(--rose);color:#3D3F45}
+:focus-visible{outline:3px dashed var(--sageink);outline-offset:4px;border-radius:10px}
+.wrap{max-width:1160px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+h1,h2,h3,h4{font-family:var(--round);font-weight:600;letter-spacing:-.005em;text-wrap:balance;color:var(--ink)}
+h2{font-size:clamp(34px,5vw,56px);line-height:1.05}
+h3{font-size:24px;line-height:1.2;font-weight:500}
+h4{font-size:19px;line-height:1.25;font-weight:500}
+.lead{font-size:clamp(18px,2vw,20px);color:var(--muted);max-width:58ch}
+.muted{color:var(--muted)}
+.ph-text{color:var(--slate);font-style:italic}
+.hand{font-family:var(--hand);font-weight:700;color:var(--roseink);font-size:27px;line-height:1.1}
+
+/* ---------- Bands with wavy edges ---------- */
+.band{position:relative;padding-block:clamp(64px,9vw,112px)}
+.band.alt{background:var(--alt);transition:background-color .6s var(--ease)}
+.band.alt::before,.band.alt::after{content:"";position:absolute;left:0;right:0;height:26px;background:var(--alt);pointer-events:none;z-index:1;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 26'%3E%3Cpath d='M0 26V13Q15 0 30 13T60 13T90 13T120 13V26Z'/%3E%3C/svg%3E") repeat-x 0 0/120px 26px;
+          mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 26'%3E%3Cpath d='M0 26V13Q15 0 30 13T60 13T90 13T120 13V26Z'/%3E%3C/svg%3E") repeat-x 0 0/120px 26px;
+  transition:background-color .6s var(--ease)}
+.band.alt::before{top:-25px}
+.band.alt::after{bottom:-25px;transform:scaleY(-1)}
+
+/* ---------- Section heads ---------- */
+.sechead{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-bottom:clamp(34px,5vw,56px)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:5px 14px 5px 8px;border-radius:999px;background:var(--card);border:2px solid var(--line);font:600 13px/1.3 var(--round);letter-spacing:.06em;text-transform:uppercase;color:var(--sageink)}
+.eyebrow svg{flex:none}
+.squig{display:block;width:150px;height:14px;margin-top:-4px;overflow:visible}
+.squig path{fill:none;stroke:var(--rose);stroke-width:4;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.2s var(--ease) .35s}
+.in .squig path,.squig.drawn path{stroke-dashoffset:0}
+
+/* ---------- Flowers (generated by JS) ---------- */
+.bloom{display:inline-block;overflow:visible}
+.bloom .pt{transform:scale(0);transform-box:fill-box;transform-origin:50% 100%;transition:transform .7s var(--spring) calc(var(--i)*80ms + .15s)}
+.bloom .ctr{transform:scale(0);transform-box:fill-box;transform-origin:center;transition:transform .5s var(--spring) .6s}
+.in .bloom .pt,.in .bloom .ctr,.bloom.open .pt,.bloom.open .ctr{transform:scale(1)}
+.spin{animation:spin 22s linear infinite}
+@keyframes spin{to{rotate:360deg}}
+.floaty{animation:floaty 5s ease-in-out infinite}
+@keyframes floaty{0%,100%{translate:0 0}50%{translate:0 -10px}}
+
+/* ---------- Header + money plant ---------- */
+.top{position:sticky;top:0;z-index:50;padding-top:env(safe-area-inset-top,0px);background:color-mix(in srgb,var(--bg) 84%,transparent);-webkit-backdrop-filter:saturate(1.3) blur(14px);backdrop-filter:saturate(1.3) blur(14px);transition:box-shadow .4s var(--ease),background-color .6s}
+.top.scrolled{box-shadow:0 12px 30px -24px rgba(110,114,123,.6)}
+.vine{position:absolute;left:0;top:env(safe-area-inset-top,0px);width:100%;height:64px;pointer-events:none;overflow:visible;z-index:2}
+.vine .stem{fill:none;stroke:var(--leaf3);stroke-width:2.6;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
+.lpop{transform:scale(0);transform-box:fill-box;transform-origin:50% 0;transition:transform .6s var(--spring)}
+.lpop.on{transform:scale(1)}
+.lsway{transform-box:fill-box;transform-origin:50% 0;animation:sway 4.2s ease-in-out infinite;animation-delay:var(--dl,0s)}
+@keyframes sway{0%,100%{rotate:-6deg}50%{rotate:6deg}}
+.vine.happy .lsway{animation-duration:.7s}
+.topin{position:relative;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 16px;padding-top:30px;padding-bottom:4px}
+.brandrow{display:flex;align-items:flex-end;gap:8px}
+.pot{position:relative;z-index:3;flex:none;width:46px;height:46px;padding:0;border:0;background:none;transition:transform .4s var(--spring)}
+.pot:hover{transform:rotate(-6deg) scale(1.06)}
+.pot.squish{animation:squish .6s var(--spring)}
+@keyframes squish{0%{scale:1}30%{scale:1.12 .86}60%{scale:.94 1.08}100%{scale:1}}
+.pot .eye{transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}
+@keyframes blink{0%,92%,100%{scale:1 1}95%{scale:1 .1}}
+.brand{font:600 30px/1 var(--round);color:var(--ink);text-decoration:none;padding-bottom:4px;transition:color .3s}
+.brand:hover{color:var(--roseink)}
+.drop{position:fixed;z-index:70;width:9px;height:12px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:#B9D3E0;pointer-events:none;animation:drip .7s ease-in forwards}
+@keyframes drip{from{translate:0 -30px;opacity:0}20%{opacity:1}to{translate:0 22px;opacity:0}}
+.bubble{position:absolute;left:max(18px,env(safe-area-inset-left,0px));top:calc(env(safe-area-inset-top,0px) + 80px);z-index:4;background:var(--card);border:2px solid var(--line);border-radius:16px 16px 16px 4px;padding:6px 14px;font:700 22px/1.1 var(--hand);color:var(--sageink);box-shadow:var(--shadow);opacity:0;translate:0 8px;scale:.8;pointer-events:none;transition:opacity .35s,translate .45s var(--spring),scale .45s var(--spring)}
+.bubble.show{opacity:1;translate:0 0;scale:1}
+
+/* World toggle */
+.toggle{position:relative;display:inline-grid;grid-template-columns:1fr 1fr;align-items:center;min-height:44px;padding:4px;border-radius:999px;border:2px solid var(--line);background:var(--card);font:600 14.5px var(--round);box-shadow:var(--shadow)}
+.toggle .opt{position:relative;z-index:1;padding:0 14px;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:34px;color:var(--muted);transition:color .35s}
+.toggle .knob{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:999px;background:var(--sage);transition:translate .55s var(--spring),background .4s}
+.toggle[aria-checked="true"] .knob{translate:100% 0;background:var(--rose)}
+.toggle[aria-checked="false"] .opt:first-of-type,.toggle[aria-checked="true"] .opt:nth-of-type(2){color:#2F3236}
+.toggle:hover .knob{filter:brightness(1.03)}
+
+.nav{position:relative;flex-basis:100%;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-inline:-10px;padding:4px 0 8px}
+.nav::-webkit-scrollbar{display:none}
+.navblob{position:absolute;top:4px;height:40px;left:0;width:0;border-radius:999px;background:var(--rose-soft);border:2px solid var(--line);opacity:0;transition:left .5s var(--spring),width .5s var(--spring),opacity .3s;z-index:0}
+.nl{position:relative;z-index:1;flex:none;background:none;border:0;min-height:40px;padding:0 14px;border-radius:999px;font:500 15px var(--round);color:var(--muted);transition:color .25s}
+.nl:hover{color:var(--ink)}
+.nl[aria-current="true"]{color:var(--roseink)}
+
+/* ---------- World switch ---------- */
+main{transition:opacity .3s ease,translate .3s ease}
+main.leaving{opacity:0;translate:0 12px}
+main.entering{animation:enter .6s var(--ease)}
+@keyframes enter{from{opacity:0;translate:0 16px}to{opacity:1;translate:0 0}}
+::view-transition-old(root){animation:.28s ease both vtout}
+::view-transition-new(root){animation:.55s var(--ease) both vtin}
+@keyframes vtout{to{opacity:0;transform:translateY(-8px)}}
+@keyframes vtin{from{opacity:0;transform:translateY(16px)}}
+
+/* ---------- Reveal ---------- */
+.rv{opacity:0;translate:0 28px;transition:opacity .9s var(--ease) var(--d,0ms),translate .9s var(--spring) var(--d,0ms),transform .45s var(--spring),rotate .5s var(--spring),scale .5s var(--spring),border-color .3s,background .3s,box-shadow .3s}
+.rv.in{opacity:1;translate:0 0}
+img.fade{opacity:0;transition:opacity .7s ease}
+img.fade.loaded{opacity:1}
+
+/* ---------- Buttons, chips, tags ---------- */
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 26px;border-radius:999px;border:0;font:600 16px var(--round);text-decoration:none;background:var(--rose);color:#4A2C2A;box-shadow:0 5px 0 var(--roseshadow);transition:translate .25s var(--spring),box-shadow .25s var(--spring),background .3s}
+.btn:hover{translate:0 -2px;box-shadow:0 7px 0 var(--roseshadow)}
+.btn:active{translate:0 3px;box-shadow:0 2px 0 var(--roseshadow)}
+.btn.sage{background:var(--sage);color:#25342B;box-shadow:0 5px 0 var(--sageshadow)}
+.btn.sage:hover{box-shadow:0 7px 0 var(--sageshadow)}
+.btn.sage:active{box-shadow:0 2px 0 var(--sageshadow)}
+.btn.ghost{background:var(--card);color:var(--ink);box-shadow:0 5px 0 var(--line);outline:2px solid var(--line);outline-offset:-2px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:40px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:var(--card);font:500 14.5px var(--round);color:var(--muted);transition:all .3s var(--spring)}
+.chip:hover{border-color:var(--rose);color:var(--ink);translate:0 -2px}
+.chip[aria-pressed="true"]{background:var(--sage);border-color:var(--sage);color:#25342B}
+.tag{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:999px;background:var(--rose-soft);color:var(--roseink);font:600 12.5px var(--round);letter-spacing:.03em}
+.tag.sage{background:var(--sage-soft);color:var(--sageink)}
+
+/* ---------- Cards ---------- */
+.card{background:var(--card);border:2px solid var(--line);border-radius:28px;padding:28px;box-shadow:var(--shadow);transition:transform .45s var(--spring),border-color .3s,box-shadow .3s}
+.card:hover{transform:translateY(-6px) rotate(-.6deg);border-color:var(--rose)}
+.grid{display:grid;gap:24px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.icon{width:56px;height:56px;border-radius:20px;display:grid;place-items:center;color:var(--sageink);background:var(--sage-soft);rotate:-4deg;transition:rotate .5s var(--spring),scale .5s var(--spring)}
+.icon.rose{background:var(--rose-soft);color:var(--roseink)}
+.icon.mist{background:var(--mist-soft);color:#5E6370}
+.card:hover .icon,.prod:hover .icon{rotate:8deg;scale:1.1}
+.tape{position:absolute;top:-13px;left:50%;width:92px;height:26px;translate:-50% 0;rotate:var(--tr,-3deg);background:repeating-linear-gradient(90deg,rgba(236,183,179,.75) 0 10px,rgba(244,221,213,.85) 10px 20px);border-radius:3px}
+.tape.sage{background:repeating-linear-gradient(90deg,rgba(164,184,172,.75) 0 10px,rgba(220,225,218,.9) 10px 20px)}
+
+/* ---------- Hero ---------- */
+.hero{overflow:hidden;padding-top:clamp(36px,6vw,72px)}
+.petals{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.petals i{position:absolute;top:-30px;left:var(--x);width:var(--s);height:calc(var(--s)*.8);border-radius:80% 0 80% 0;background:var(--c);opacity:.7;animation:fall var(--t) linear var(--dl) infinite}
+@keyframes fall{0%{translate:0 0;rotate:0deg}25%{translate:30px 25vh}50%{translate:-10px 50vh;rotate:180deg}75%{translate:35px 75vh}100%{translate:0 105vh;rotate:360deg}}
+.herogrid{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);gap:clamp(32px,6vw,72px);align-items:center}
+@media (max-width:860px){.herogrid{grid-template-columns:1fr}}
+.sticker{display:inline-flex;align-items:center;gap:8px;rotate:-3deg;background:var(--card);border:2px dashed var(--rose);border-radius:14px;padding:4px 16px;font:700 24px/1.2 var(--hand);color:var(--roseink);box-shadow:var(--shadow)}
+.wave{display:inline-block;transform-origin:70% 80%;animation:wavehand 2.4s ease-in-out infinite}
+@keyframes wavehand{0%,60%,100%{rotate:0deg}10%,30%{rotate:16deg}20%,40%{rotate:-8deg}}
+.hello{font-size:clamp(50px,9.5vw,108px);line-height:1;margin:22px 0 22px;font-weight:600}
+.name{display:inline-block;color:var(--roseink);text-shadow:4px 4px 0 var(--blush)}
+.name span{display:inline-block;animation:hop .8s var(--spring) both;animation-delay:calc(var(--i)*90ms + .25s);transition:transform .35s var(--spring)}
+.name span:hover{transform:translateY(-10px) rotate(-8deg)}
+@keyframes hop{0%{opacity:0;translate:0 40px;scale:.6}100%{opacity:1;translate:0 0;scale:1}}
+.hero .lead{margin-bottom:30px}
+.facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.fact{display:flex;align-items:center;gap:12px;padding:10px 18px 10px 10px;border-radius:20px;background:var(--card);border:2px solid var(--line);font-size:15px;line-height:1.35;transition:transform .45s var(--spring)}
+.fact:hover{transform:translateY(-4px) rotate(-1.5deg)}
+.fact b{display:block;font:600 12px var(--round);letter-spacing:.08em;text-transform:uppercase;color:var(--slate)}
+.fact .icon{width:42px;height:42px;border-radius:14px}
+
+/* ---------- About ---------- */
+.notes3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px}
+.note{position:relative;border-radius:24px;padding:34px 26px 26px;box-shadow:var(--shadow);rotate:var(--r);transition:rotate .5s var(--spring),transform .5s var(--spring)}
+.note:hover{rotate:0deg;transform:translateY(-6px)}
+.note:nth-child(1){background:var(--rose-soft);--r:-1.5deg}
+.note:nth-child(2){background:var(--card);--r:1deg;border:2px solid var(--line)}
+.note:nth-child(3){background:var(--sage-soft);--r:-.8deg}
+.note h3{margin-bottom:10px}
+
+/* ---------- Exploring ---------- */
+.topic h3{margin:16px 0 8px}
+.learn{margin-top:30px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.paper{position:relative;background:var(--card);border:2px solid var(--line);border-radius:24px;padding:30px 26px 22px;background-image:linear-gradient(transparent 33px,var(--line) 34px);background-size:100% 34px;background-position:0 18px}
+.paper h3{margin-bottom:10px;background:var(--card);display:inline-block;padding-right:8px}
+.fl-list li{position:relative;padding-left:28px;line-height:34px;color:var(--muted)}
+.fl-list li::before{content:"";position:absolute;left:0;top:9px;width:16px;height:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-20 -20 40 40'%3E%3Cg fill='%23ECB7B3'%3E%3Cellipse cy='-9' rx='7' ry='9'/%3E%3Cellipse cy='-9' rx='7' ry='9' transform='rotate(72)'/%3E%3Cellipse cy='-9' rx='7' ry='9' transform='rotate(144)'/%3E%3Cellipse cy='-9' rx='7' ry='9' transform='rotate(216)'/%3E%3Cellipse cy='-9' rx='7' ry='9' transform='rotate(288)'/%3E%3C/g%3E%3Ccircle r='5' fill='%23A4B8AC'/%3E%3C/svg%3E") center/contain no-repeat;transition:rotate .6s var(--spring)}
+.fl-list li:hover::before{rotate:144deg}
+.fl-list li.real{color:var(--ink)}
+
+/* ---------- AI x Healthcare ---------- */
+.feature{position:relative;margin-top:clamp(48px,7vw,84px);border-radius:44px;padding:clamp(26px,5vw,60px);background:linear-gradient(160deg,var(--sage-soft),#FFFFFF 45%,var(--rose-soft));border:2px solid var(--line);overflow:hidden}
+.feature .net{position:absolute;right:-30px;top:-20px;width:min(380px,60%);opacity:.5;pointer-events:none}
+.fhead{position:relative;max-width:720px;margin-bottom:36px}
+.fhead h3{font:600 clamp(40px,6vw,66px)/1 var(--round);margin:14px 0 14px}
+.fhead h3 em{font-style:normal;color:var(--roseink);display:inline-block;animation:pulse 2.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{scale:1}50%{scale:1.18}}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:40px;position:relative}
+.why li{background:rgba(255,255,255,.75);border:2px solid var(--line);border-radius:20px;padding:14px 18px;font-size:15.5px;line-height:1.5}
+.why b{display:block;font:600 12px var(--round);letter-spacing:.08em;text-transform:uppercase;color:var(--sageink);margin-bottom:2px}
+.pcards{position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:26px}
+.pcard{background:var(--card);border:2px solid var(--line);border-radius:32px;padding:clamp(22px,3vw,34px);box-shadow:var(--shadow);display:flex;flex-direction:column;gap:18px}
+.pcard h4{font:600 clamp(22px,2.6vw,28px)/1.15 var(--round)}
+.pcard .sub{font:700 13px var(--round);letter-spacing:.08em;text-transform:uppercase;color:var(--slate);margin-bottom:-8px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.stat{border-radius:20px;padding:14px 16px;background:var(--rose-soft)}
+.stat:nth-child(2){background:var(--sage-soft)}
+.stat:nth-child(3){background:var(--mist-soft)}
+.stat b{display:block;font:600 28px/1.1 var(--round);color:var(--roseink)}
+.stat:nth-child(2) b{color:var(--sageink)}
+.stat:nth-child(3) b{color:#5E6370}
+.stat span{font-size:13.5px;line-height:1.4;display:block;margin-top:4px;color:var(--muted)}
+.pipe{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;position:relative;counter-reset:pp}
+.pipe::before{content:"";position:absolute;left:8%;right:8%;top:22px;border-top:3px dotted var(--rose)}
+.pipe li{position:relative;text-align:center;font-size:13.5px;line-height:1.35}
+.pipe .n{display:grid;place-items:center;width:46px;height:46px;margin:0 auto 8px;border-radius:50%;background:var(--card);border:3px solid var(--rose);font:600 17px var(--round);color:var(--roseink);transition:scale .4s var(--spring),background .3s}
+.pipe li:hover .n{scale:1.15;background:var(--rose-soft)}
+.pipe li:last-child .n{border-color:var(--sage);color:var(--sageink);background:var(--sage-soft)}
+.pipe b{display:block;font:600 14.5px/1.25 var(--round);color:var(--ink)}
+.pipe small{color:var(--muted)}
+@media (max-width:640px){.pipe{grid-template-columns:1fr;gap:12px}.pipe::before{left:22px;right:auto;top:20px;bottom:20px;border-top:0;border-left:3px dotted var(--rose)}.pipe li{display:grid;grid-template-columns:46px 1fr;gap:4px 14px;text-align:left;align-items:center}.pipe .n{margin:0}}
+.minihead{font:600 14px var(--round);letter-spacing:.08em;text-transform:uppercase;color:var(--sageink)}
+.callout{border-radius:20px;padding:14px 18px;background:var(--sage-soft);font-size:15px;line-height:1.5;display:flex;gap:12px;align-items:flex-start}
+.callout svg{flex:none;margin-top:2px;color:var(--sageink)}
+
+/* Robotic hand demo */
+.handdemo{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:20px;align-items:center;background:linear-gradient(160deg,var(--rose-soft),var(--mist-soft));border-radius:26px;padding:18px}
+@media (max-width:520px){.handdemo{grid-template-columns:1fr;justify-items:center}}
+.handsvg{width:100%;max-width:180px;height:auto;overflow:visible}
+.handsvg .fg{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(calc(1 - var(--c,0)*.6));transition:transform .18s ease-out}
+.handsvg .thumb{transform-box:fill-box;transform-origin:50% 100%;rotate:calc(var(--c,0)*62deg);transition:rotate .18s ease-out}
+.handsvg .heart{transform-box:fill-box;transform-origin:center;scale:calc(.4 + var(--c,0)*.9);transition:scale .2s var(--spring)}
+.handsvg .led{opacity:calc(.25 + var(--c,0)*.75)}
+.hctrl{display:flex;flex-direction:column;gap:10px;min-width:0;width:100%}
+.emg{width:100%;height:56px;background:var(--card);border-radius:14px;border:2px solid var(--line)}
+.emg polyline{fill:none;stroke:var(--roseink);stroke-width:2;stroke-linejoin:round}
+.readout{display:flex;flex-wrap:wrap;gap:6px 16px;font:500 14px var(--round);color:var(--muted)}
+.readout b{color:var(--ink);font-variant-numeric:tabular-nums}
+.range{width:100%;accent-color:var(--roseink)}
+.hold{align-self:flex-start;min-height:44px;padding:0 20px;font-size:15px;touch-action:none;user-select:none;-webkit-user-select:none}
+.log{position:relative;margin-top:30px;display:grid;gap:10px}
+.log li{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;padding:12px 18px;border-radius:18px;background:rgba(255,255,255,.85);border:2px solid var(--line)}
+.log time{font:700 21px var(--hand);color:var(--roseink);min-width:120px}
+
+/* ---------- Projects ---------- */
+.cat{margin-top:56px}
+.cat:first-of-type{margin-top:0}
+.cat>h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:22px}
+.cat>h3 small{font:500 15px var(--body);color:var(--muted)}
+.proj{position:relative;display:flex;flex-direction:column;gap:12px;overflow:hidden;padding-top:36px}
+.proj::before{content:"";position:absolute;left:0;right:0;top:0;height:12px;background:var(--rose)}
+.proj.innovation::before{background:var(--sage)}
+.proj.leadership::before{background:var(--mist)}
+.proj .meta{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14.5px;color:var(--muted)}
+.proj .meta b{color:var(--ink);font-weight:700}
+.proj .tag{align-self:flex-start}
+.proj a.more{margin-top:auto;font:600 15px var(--round);text-decoration:none;display:inline-flex;gap:6px;align-items:center}
+.proj a.more:hover{text-decoration:underline wavy}
+
+
+/* ---------- Hero doodle ---------- */
+.doodle{position:relative;width:100%;max-width:440px;aspect-ratio:1;justify-self:center}
+.dcircle{position:absolute;inset:8%;border-radius:58% 42% 48% 52%/52% 48% 52% 48%;background:linear-gradient(150deg,var(--rose-soft),var(--blush) 55%,var(--mist));animation:morph 12s ease-in-out infinite}
+@keyframes morph{0%,100%{border-radius:58% 42% 48% 52%/52% 48% 52% 48%}33%{border-radius:45% 55% 60% 40%/45% 60% 40% 55%}66%{border-radius:52% 48% 40% 60%/60% 42% 58% 40%}}
+.brain{position:absolute;left:16%;top:20%;width:68%;height:auto;overflow:visible}
+.brain .blinker{transform-box:fill-box;transform-origin:center;animation:blink 4.5s infinite}
+.doodle .deco,.doodle .dheart,.doodle .spark{position:absolute;pointer-events:none}
+.dheart{animation:heartup 4s ease-in-out infinite}
+.dheart.h1{right:16%;top:12%}
+.dheart.h2{left:18%;top:30%;animation-delay:-2s}
+@keyframes heartup{0%,100%{translate:0 0;scale:1}50%{translate:0 -14px;scale:1.12}}
+.spark{animation:twinkle 2.6s ease-in-out infinite}
+.spark.s1{right:6%;top:46%}
+.spark.s2{left:4%;top:56%;animation-delay:-.9s}
+.spark.s3{left:58%;bottom:8%;animation-delay:-1.7s}
+@keyframes twinkle{0%,100%{scale:.5;opacity:.4;rotate:0deg}50%{scale:1.1;opacity:1;rotate:45deg}}
+@media (max-width:860px){.doodle{max-width:320px}}
+
+/* ---------- Coding side of the hand ---------- */
+.codegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+.codegrid li{border-radius:18px;padding:12px 14px;background:var(--mist-soft);font-size:14px;line-height:1.45;color:var(--muted)}
+.codegrid b{display:block;font:600 15px var(--round);color:var(--ink);margin-bottom:2px}
+.codebubble{border-radius:18px;padding:14px 18px;background:#43474F;color:#F7F3F1;font:500 14px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-x:auto;white-space:nowrap}
+.codebubble .cmt{color:#A4B8AC}
+.codebubble .num{color:#ECB7B3}
+
+/* ---------- Projects: wide card ---------- */
+.proj.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:12px 32px;align-items:center}
+.proj.wide .ptext{display:flex;flex-direction:column;gap:12px}
+.proj.wide .pimg{border-radius:20px;overflow:hidden;aspect-ratio:4/3;box-shadow:var(--shadow);rotate:1.5deg;transition:rotate .5s var(--spring)}
+.proj.wide:hover .pimg{rotate:0deg}
+.proj.wide .pimg img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:760px){.proj.wide{grid-template-columns:1fr}}
+.proj .authors{font-size:14px;color:var(--muted)}
+
+/* ---------- Ani Krafts business card ---------- */
+.biz{position:relative;background:var(--card);border:2px solid var(--line);border-radius:32px;padding:clamp(26px,3.5vw,38px);box-shadow:var(--shadow);rotate:1deg;transition:rotate .5s var(--spring)}
+.biz:hover{rotate:0deg}
+.biz h3{font-size:28px;margin:4px 0 12px}
+.bizchips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:22px 0}
+.bizchips li{display:flex;align-items:center;gap:10px;padding:8px;border-radius:18px;background:var(--mist-soft);font:600 15px var(--round);transition:transform .45s var(--spring)}
+.bizchips li:hover{transform:translateY(-3px) rotate(-1.5deg)}
+.bizchips .icon{width:40px;height:40px;border-radius:14px}
+.bizdream{display:flex;gap:10px;align-items:flex-start;padding:14px 16px;border-radius:18px;background:var(--rose-soft);font-weight:600;line-height:1.5}
+.bizdream svg{flex:none;margin-top:2px}
+
+/* ---------- Photobooth ---------- */
+.booth{margin-top:clamp(48px,6vw,72px);position:relative;background:linear-gradient(160deg,var(--rose-soft),#FFFFFF 50%,var(--sage-soft));border:2px solid var(--line);border-radius:44px;padding:clamp(26px,4vw,56px) clamp(18px,4vw,56px);overflow:hidden;text-align:center}
+.booth .deco{position:absolute;pointer-events:none}
+.booth>.hand{display:block;margin-bottom:4px}
+.booth h3{font:600 clamp(28px,4vw,42px)/1.1 var(--round);margin-bottom:30px}
+.bstage{position:relative;max-width:440px;margin:0 auto}
+.bframe{padding:16px 16px 14px;--r:-1.5deg}
+.bview{position:relative;overflow:hidden;border-radius:6px;aspect-ratio:4/5;touch-action:pan-y;cursor:grab;outline-offset:6px}
+.bview.dragging{cursor:grabbing}
+.btrack{display:flex;height:100%;transition:transform .75s cubic-bezier(.22,.9,.28,1);will-change:transform}
+.btrack.drag{transition:none}
+.bslide{flex:0 0 100%;height:100%;margin:0;overflow:hidden}
+.bslide img,.bslide .ph{width:100%;height:100%;object-fit:cover;display:block;scale:1.08;transition:scale 1.4s var(--ease),opacity .7s ease;user-select:none;-webkit-user-drag:none;pointer-events:none}
+.bslide.cur img,.bslide.cur .ph{scale:1}
+.bcap{min-height:2.6em;padding-top:12px;display:grid;place-items:center;font:700 25px/1.15 var(--hand);color:var(--ink);transition:opacity .35s ease,translate .45s var(--spring)}
+.bcap.swap{opacity:0;translate:0 8px}
+.bprog{height:5px;border-radius:5px;background:var(--mist-soft);overflow:hidden;margin:6px 8px 0}
+.bprog span{display:block;height:100%;width:100%;border-radius:5px;background:linear-gradient(90deg,var(--sage),var(--rose));transform-origin:0 50%;transform:scaleX(0)}
+.bprog span.run{animation:bfill var(--dur,5s) linear forwards}
+.bprog span.paused{animation-play-state:paused}
+@keyframes bfill{to{transform:scaleX(1)}}
+.ctrl{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:24px}
+.arrow{width:54px;height:54px;border-radius:50%;border:0;background:var(--rose);color:#4A2C2A;box-shadow:0 4px 0 var(--roseshadow);display:grid;place-items:center;transition:translate .25s var(--spring),box-shadow .25s}
+.arrow:hover{translate:0 -2px;box-shadow:0 6px 0 var(--roseshadow)}
+.arrow:active{translate:0 3px;box-shadow:0 1px 0 var(--roseshadow)}
+.arrow.small{width:44px;height:44px;background:var(--sage);color:#25342B;box-shadow:0 4px 0 var(--sageshadow)}
+.count{font:600 15px var(--round);letter-spacing:.1em;min-width:92px;text-align:center;font-variant-numeric:tabular-nums;background:var(--card);border:2px dashed var(--rose);border-radius:999px;padding:8px 14px}
+.thumbs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:22px}
+.thumb{width:62px;height:62px;padding:0;border-radius:16px;border:3px solid #fff;background:var(--blush) center/cover;box-shadow:var(--shadow);opacity:.6;rotate:var(--tr,0deg);transition:opacity .3s,scale .4s var(--spring),rotate .4s var(--spring),border-color .3s}
+.thumb:hover{opacity:1;scale:1.08}
+.thumb[aria-current="true"]{opacity:1;border-color:var(--rose);scale:1.14;rotate:0deg}
+@media (max-width:520px){.thumb{width:48px;height:48px;border-radius:12px}}
+
+/* ---------- Say hi ---------- */
+.hi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+@media (max-width:860px){.hi{grid-template-columns:1fr}}
+.env{width:120px;height:auto;margin-bottom:12px;overflow:visible;cursor:pointer}
+.env .flap{transform-box:fill-box;transform-origin:50% 0;transition:transform .6s var(--spring)}
+.env .letter{transition:translate .6s var(--spring) .1s}
+.env:hover .flap,.env.open .flap{transform:scaleY(-1)}
+.env:hover .letter,.env.open .letter{translate:0 -22px}
+.links{display:flex;flex-direction:column;gap:12px}
+.lk{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:18px 22px;border-radius:22px;background:var(--card);border:2px solid var(--line);text-decoration:none;color:var(--ink);transition:transform .45s var(--spring),border-color .3s}
+a.lk:hover{transform:translateX(6px) rotate(-.8deg);border-color:var(--rose)}
+.lk b{display:block;font:600 12px var(--round);letter-spacing:.08em;text-transform:uppercase;color:var(--slate)}
+.lk span.v{font:500 17px var(--round);word-break:break-word}
+.copy{min-height:40px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:var(--rose-soft);font:600 14px var(--round);color:var(--roseink);transition:scale .3s var(--spring)}
+.copy:hover{scale:1.06}
+
+/* ---------- Footer garden ---------- */
+footer{position:relative;margin-top:40px;padding-bottom:max(24px,env(safe-area-inset-bottom,0px))}
+.garden{display:flex;justify-content:space-around;align-items:flex-end;height:84px;overflow:hidden;border-bottom:3px solid var(--mist);padding:0 10px}
+.garden .fw{display:flex;flex-direction:column;align-items:center;transform-origin:50% 100%;animation:sway2 var(--t,5s) ease-in-out infinite;animation-delay:var(--dl,0s)}
+@keyframes sway2{0%,100%{rotate:-4deg}50%{rotate:4deg}}
+.garden .st{width:3px;background:var(--leaf1);border-radius:3px}
+.footin{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:20px;font-size:15px;color:var(--muted)}
+.footin a{font:600 15px var(--round)}
+.totop{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:max(18px,env(safe-area-inset-bottom,0px));z-index:40;width:54px;height:54px;border-radius:50%;border:2px solid var(--line);background:var(--card);display:grid;place-items:center;box-shadow:var(--shadow);opacity:0;translate:0 16px;scale:.8;pointer-events:none;transition:opacity .4s,translate .5s var(--spring),scale .5s var(--spring)}
+.totop.show{opacity:1;translate:0 0;scale:1;pointer-events:auto}
+.totop:hover svg{rotate:72deg}
+.totop svg{transition:rotate .6s var(--spring)}
+.pop{position:fixed;z-index:80;pointer-events:none;translate:-50% -50%;animation:popf 1s var(--ease) forwards}
+@keyframes popf{0%{scale:0;rotate:-60deg;opacity:1}40%{scale:1.1;opacity:1}100%{scale:.9;rotate:40deg;opacity:0;translate:-50% -90%}}
+
+/* ===================== Creative side ===================== */
+#creative{background-image:radial-gradient(rgba(236,183,179,.45) 1.2px,transparent 1.4px);background-size:26px 26px}
+#creative h2{font-size:clamp(38px,5.6vw,62px)}
+.pol{position:relative;background:#fff;padding:12px 12px 16px;border-radius:8px;box-shadow:var(--shadow);rotate:var(--r,0deg);transition:rotate .5s var(--spring),scale .5s var(--spring)}
+.pol:hover{rotate:0deg;scale:1.04}
+.pol>img,.ph{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:4px}
+.pol figcaption{font:700 24px/1.15 var(--hand);padding-top:12px;text-align:center;color:var(--ink)}
+.ph{background:linear-gradient(145deg,var(--blush),var(--mist));display:grid;place-items:center;align-content:center;gap:8px;color:#5A5E66;font:600 12px var(--round);letter-spacing:.1em;text-transform:uppercase;text-align:center;padding:12px}
+.ph svg{opacity:.7}
+.pin{position:absolute;top:-9px;left:50%;width:20px;height:20px;translate:-50% 0;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0 12%,var(--sage) 13% 100%);box-shadow:0 3px 5px rgba(0,0,0,.18)}
+
+.welcome{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,6vw,72px);align-items:center}
+@media (max-width:860px){.welcome{grid-template-columns:1fr}}
+.welcome h1{font-size:clamp(44px,7.4vw,88px);line-height:1.02;margin:18px 0 22px}
+.welcome h1 span{color:var(--roseink);text-shadow:3px 3px 0 var(--blush)}
+.collage{position:relative;height:clamp(340px,44vw,500px)}
+.collage .pol{position:absolute;width:52%}
+.collage .pol:nth-child(1){left:2%;top:4%;--r:-6deg}
+.collage .pol:nth-child(2){right:2%;top:0;--r:5deg;z-index:2}
+.collage .pol:nth-child(3){left:24%;bottom:0;--r:-2deg;z-index:3}
+.collage .deco{position:absolute;z-index:4;pointer-events:none}
+
+.brandbox{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+@media (max-width:900px){.brandbox{grid-template-columns:1fr}}
+.prods{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin:28px 0}
+.prod{background:var(--card);border:2px solid var(--line);border-radius:26px;padding:24px;transition:transform .45s var(--spring)}
+.prod:hover{transform:translateY(-6px) rotate(-1.5deg)}
+.prod h3{margin:14px 0 6px}
+
+.market{position:relative;width:100%;max-width:940px;margin:clamp(40px,6vw,64px) auto 0}
+.market .pol{padding:16px 16px 22px}
+.market img{display:block;width:100%;height:auto;border-radius:4px}
+.market figcaption{font-size:30px}
+
+
+
+
+.jr{position:relative;display:flex;flex-direction:column;gap:20px;max-width:820px;margin-inline:auto}
+.jr::before{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:3px dashed var(--rose);translate:-1px 0}
+@media (max-width:700px){.jr::before{left:14px}}
+.jd{position:relative;width:calc(50% - 34px)}
+.jd:nth-child(even){align-self:flex-end}
+@media (max-width:700px){.jd,.jd:nth-child(even){width:auto;margin-left:46px;align-self:stretch}}
+.jd .jf{position:absolute;top:18px;right:-51px;width:30px;height:30px;transition:rotate .6s var(--spring),scale .4s var(--spring)}
+.jd:nth-child(even) .jf{right:auto;left:-51px}
+@media (max-width:700px){.jd .jf,.jd:nth-child(even) .jf{left:-49px;right:auto}}
+.jd[open] .jf,.jd:hover .jf{rotate:144deg;scale:1.2}
+.jd summary{position:relative;list-style:none;cursor:pointer;background:var(--card);border:2px solid var(--line);border-radius:22px;padding:18px 22px;box-shadow:var(--shadow);transition:transform .45s var(--spring),border-color .3s}
+.jd summary::-webkit-details-marker{display:none}
+.jd summary:hover{transform:translateY(-4px) rotate(-.6deg);border-color:var(--rose)}
+.jd .yr{font:700 25px var(--hand);color:var(--roseink)}
+.jd h3{font-size:22px;margin-top:2px}
+.jd .more{padding:14px 22px 4px;font-size:15.5px;color:var(--muted)}
+.jd .goal{font-style:italic}
+:root{interpolate-size:allow-keywords}
+.jd::details-content{block-size:0;overflow:hidden;opacity:0;transition:block-size .45s var(--ease),opacity .35s ease,content-visibility .45s allow-discrete}
+.jd[open]::details-content{block-size:auto;opacity:1}
+
+.board{background:var(--card);border:2px solid var(--line);border-radius:40px;padding:clamp(28px,5vw,60px);position:relative}
+.nts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:30px;margin-top:36px}
+.nt{position:relative;padding:32px 22px 22px;border-radius:6px;box-shadow:var(--shadow);rotate:var(--r,0deg);display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink);transition:rotate .5s var(--spring),translate .5s var(--spring)}
+.nt:nth-child(1){background:#FCEFEA}
+.nt:nth-child(2){background:#EDF2EE}
+.nt:nth-child(3){background:#F4F6F3}
+.nt:hover{rotate:0deg;translate:0 -6px}
+.nt h3{font-size:22px}
+.nt small{font:700 23px var(--hand);color:var(--roseink)}
+.nt .v{word-break:break-word;font-weight:600}
+.nt .copy{align-self:flex-start;margin-top:8px;background:#fff}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv{opacity:1;translate:0 0}
+  img.fade{opacity:1}
+  .bloom .pt,.bloom .ctr,.lpop{transform:none}
+  .squig path{stroke-dashoffset:0}
+  .petals{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <svg class="vine" id="vine" aria-hidden="true"><path class="stem" id="vineStem" pathLength="1"/><g id="vineLeaves"></g></svg>
+  <div class="wrap topin">
+    <div class="brandrow">
+      <button class="pot" id="pot" aria-label="Water the money plant">
+        <svg viewBox="0 0 46 46" width="46" height="46" aria-hidden="true">
+          <path d="M23 18 C22 12 18 9 14 9 C15 13 18 16 23 18Z" fill="#8EA997"/>
+          <path d="M23 18 C24 11 28 7 33 7 C32 12 28 16 23 18Z" fill="#A4B8AC"/>
+          <path d="M9 18 H37 L33 42 Q32.5 44 30 44 H16 Q13.5 44 13 42 Z" fill="#ECB7B3"/>
+          <rect x="7" y="16" width="32" height="7" rx="3.5" fill="#E2A39E"/>
+          <g class="eye"><ellipse cx="18.5" cy="30" rx="1.8" ry="2.2" fill="#474A52"/></g>
+          <g class="eye"><ellipse cx="27.5" cy="30" rx="1.8" ry="2.2" fill="#474A52"/></g>
+          <path d="M20.5 34 Q23 36.5 25.5 34" fill="none" stroke="#474A52" stroke-width="1.6" stroke-linecap="round"/>
+          <ellipse cx="15.5" cy="34" rx="2.4" ry="1.4" fill="#F4DDD5"/>
+          <ellipse cx="30.5" cy="34" rx="2.4" ry="1.4" fill="#F4DDD5"/>
+        </svg>
+      </button>
+      <a class="brand" href="#academic" aria-label="Anika, back to the start">Anika</a>
+    </div>
+    <button class="toggle" id="toggle" role="switch" aria-checked="false" aria-label="Show the creative side">
+      <span class="opt"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7"/></svg>Academic</span>
+      <span class="opt"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.2 5.4L20 9l-4.4 3.8L17 19l-5-3.2L7 19l1.4-6.2L4 9l5.8-.6z"/></svg>Creative</span>
+      <span class="knob" aria-hidden="true"></span>
+    </button>
+    <nav class="nav" id="nav-academic" aria-label="Academic sections">
+      <span class="navblob" aria-hidden="true"></span>
+      <button class="nl" data-go="about">About</button>
+      <button class="nl" data-go="exploring">Exploring</button>
+      <button class="nl" data-go="ai-healthcare">AI × Healthcare</button>
+      <button class="nl" data-go="projects">Research &amp; Projects</button>
+      <button class="nl" data-go="sayhi">Say Hi</button>
+    </nav>
+    <nav class="nav" id="nav-creative" aria-label="Creative sections" hidden>
+      <span class="navblob" aria-hidden="true"></span>
+      <button class="nl" data-go="welcome">Welcome</button>
+      <button class="nl" data-go="ani-krafts">Ani Krafts</button>
+      <button class="nl" data-go="boothbox">Photobooth</button>
+      <button class="nl" data-go="journey">My Journey</button>
+      <button class="nl" data-go="guestbook">Guestbook</button>
+    </nav>
+  </div>
+  <div class="bubble" id="potBubble" aria-live="polite"></div>
+</header>
+
+<main>
+<!-- ================= ACADEMIC SIDE ================= -->
+<div id="academic">
+
+  <section id="welcome-a" class="band hero">
+    <div class="petals" id="petals" aria-hidden="true"></div>
+    <div class="wrap herogrid">
+      <div class="rv" data-reveal>
+        <h1 class="hello">Hi, I'm <span class="name" id="heroName">Anika</span></h1>
+        <p class="lead">First-year Medical Sciences student in London, Ontario, curious about neuroscience, medicine, and how technology can make healthcare better, especially for kids.</p>
+        <div class="cta">
+          <button class="btn" data-go="ai-healthcare">See what I'm building</button>
+          <a class="btn sage" href="#creative">The Creative Side</a>
+        </div>
+        <div class="facts">
+          <div class="fact"><span class="icon rose"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><div><b>Studying</b>Medical Sciences, year one</div></div>
+          <div class="fact"><span class="icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.6-9.5-9.1C.9 8.9 2.5 5 6 5c2 0 3.4 1 4 2.2.6-1.2 2-2.2 4-2.2 3.5 0 5.1 3.9 3.5 6.9C19 16.4 12 21 12 21z"/></svg></span><div><b>Interested in</b>Neuroscience, healthcare AI</div></div>
+          <div class="fact"><span class="icon mist"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span><div><b>Looking for</b>Research and internships</div></div>
+        </div>
+      </div>
+      <div class="doodle rv" data-reveal aria-hidden="true">
+        <div class="dcircle"></div>
+        <svg class="brain floaty" viewBox="0 0 240 210">
+          <path d="M120 40 C100 18 62 20 52 46 C28 46 16 70 26 90 C10 104 16 132 38 140 C40 164 66 178 88 168 C100 182 112 182 120 176 C128 182 140 182 152 168 C174 178 200 164 202 140 C224 132 230 104 214 90 C224 70 212 46 188 46 C178 20 140 18 120 40Z" fill="#F4DDD5" stroke="#E2A39E" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M120 44 V170" stroke="#E2A39E" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+          <path d="M60 70 q14 -10 24 4 M48 110 q12 -12 26 0 M70 146 q10 -14 24 -4 M180 70 q-14 -10 -24 4 M192 110 q-12 -12 -26 0 M170 146 q-10 -14 -24 -4" stroke="#E2A39E" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+          <g class="blinker"><ellipse cx="98" cy="108" rx="6" ry="7.5" fill="#474A52"/><ellipse cx="142" cy="108" rx="6" ry="7.5" fill="#474A52"/></g>
+          <circle cx="100" cy="105" r="2" fill="#fff"/><circle cx="144" cy="105" r="2" fill="#fff"/>
+          <path d="M110 126 q10 10 20 0" stroke="#474A52" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+          <ellipse cx="82" cy="126" rx="9" ry="5.5" fill="#ECB7B3"/><ellipse cx="158" cy="126" rx="9" ry="5.5" fill="#ECB7B3"/>
+        </svg>
+        <svg class="dheart h1" width="34" height="34" viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.5-9.1C.9 8.9 2.5 5 6 5c2 0 3.4 1 4 2.2.6-1.2 2-2.2 4-2.2 3.5 0 5.1 3.9 3.5 6.9C19 16.4 12 21 12 21z" fill="#ECB7B3"/></svg>
+        <svg class="dheart h2" width="24" height="24" viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.5-9.1C.9 8.9 2.5 5 6 5c2 0 3.4 1 4 2.2.6-1.2 2-2.2 4-2.2 3.5 0 5.1 3.9 3.5 6.9C19 16.4 12 21 12 21z" fill="#A4B8AC"/></svg>
+        <svg class="spark s1" width="26" height="26" viewBox="0 0 24 24"><path d="M12 1 C13 8 16 11 23 12 C16 13 13 16 12 23 C11 16 8 13 1 12 C8 11 11 8 12 1Z" fill="#F6DFAE"/></svg>
+        <svg class="spark s2" width="18" height="18" viewBox="0 0 24 24"><path d="M12 1 C13 8 16 11 23 12 C16 13 13 16 12 23 C11 16 8 13 1 12 C8 11 11 8 12 1Z" fill="#ECB7B3"/></svg>
+        <svg class="spark s3" width="22" height="22" viewBox="0 0 24 24"><path d="M12 1 C13 8 16 11 23 12 C16 13 13 16 12 23 C11 16 8 13 1 12 C8 11 11 8 12 1Z" fill="#A4B8AC"/></svg>
+        <span class="deco spin" style="left:2%;top:8%" data-flower="62,#ECB7B3"></span>
+        <span class="deco floaty" style="right:0;top:18%;animation-delay:-1.5s" data-flower="46,#A4B8AC"></span>
+        <span class="deco spin" style="left:10%;bottom:6%;animation-duration:30s" data-flower="40,#F4DDD5"></span>
+        <span class="deco floaty" style="right:12%;bottom:2%;animation-delay:-3s" data-flower="54,#ECB7B3"></span>
+        <span class="deco spin" style="left:46%;top:-2%;animation-duration:26s" data-flower="30,#DCE1DA"></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="band alt">
+    <div class="wrap">
+      <div class="sechead rv" data-reveal><div class="eyebrow">About</div><h2>A little about me</h2></div>
+      <div class="notes3">
+        <div class="note rv" data-reveal><span class="tape"></span><h3>What I study</h3><p>I'm in my first year of Medical Sciences at Western University, taking biology, chemistry, calculus, physics and psychology.</p></div>
+        <div class="note rv" data-reveal><span class="tape sage" style="--tr:3deg"></span><h3>What drives me</h3><p>I want to help find treatments, and one day cures, for neurodegenerative diseases and disorders, especially in kids. I want to use AI to build something that helps.</p></div>
+        <div class="note rv" data-reveal><span class="tape" style="--tr:-5deg"></span><h3>Where I'm headed</h3><p>I'm working toward turning my AI × Healthcare work into something big, and hopefully showing it to people who can help take it further.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="exploring" class="band">
+    <div class="wrap">
+      <div class="sechead rv" data-reveal><div class="eyebrow">Exploring</div><h2>What I'm curious about</h2>
+        <p class="lead">The subjects and ideas I'm learning, questioning and building toward.</p></div>
+      <div class="grid g3">
+        <article class="card topic rv" data-reveal>
+          <div class="icon rose"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 6 1V4a3 3 0 0 0-3 0zM15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-6 1"/></svg></div>
+          <h3>Neuroscience and medicine</h3>
+          <p class="muted">How the brain and body work, and how that knowledge turns into care. Especially neurodegenerative diseases and disorders in kids.</p>
+        </article>
+        <article class="card topic rv" data-reveal>
+          <div class="icon"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg></div>
+          <h3>Healthcare innovation</h3>
+          <p class="muted">New tools, ideas and ways of delivering care that make healthcare work better for people.</p>
+        </article>
+        <article class="card topic rv" data-reveal>
+          <div class="icon mist"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="8" r="2.5"/><circle cx="9" cy="18" r="2.5"/><path d="M8 7l8 1M7 8l2 8M17 10l-6 7"/></svg></div>
+          <h3>AI and healthcare</h3>
+          <p class="muted">Where artificial intelligence meets medicine, and what it takes to use it safely and fairly. I want to use it to build something that helps.</p>
+        </article>
+      </div>
+      <div class="learn">
+        <div class="paper rv" data-reveal><h3>Currently learning</h3><ul class="fl-list" id="learnNow"></ul></div>
+        <div class="paper rv" data-reveal><h3>Future ideas and collaborations</h3><ul class="fl-list" id="learnNext"></ul></div>
+      </div>
+
+      <!-- ===== AI x Healthcare ===== -->
+      <div class="feature rv" data-reveal id="ai-healthcare">
+        <svg class="net" aria-hidden="true" viewBox="0 0 400 300" fill="none" stroke="#A4B8AC" stroke-width="2" stroke-linecap="round"><path d="M30 220l90-80 80 40 90-100 80 50M120 140l30-100 50 140M290 80l-40 160"/><g fill="#ECB7B3" stroke="none"><circle cx="30" cy="220" r="8"/><circle cx="120" cy="140" r="8"/><circle cx="200" cy="180" r="8"/><circle cx="290" cy="80" r="8"/><circle cx="370" cy="130" r="8"/><circle cx="150" cy="40" r="8"/><circle cx="250" cy="240" r="8"/></g></svg>
+        <div class="fhead">
+          <div class="eyebrow">Featured · what I'm working on now</div>
+          <h3>AI <em>×</em> Healthcare</h3>
+          <p class="lead">A long-term project exploring how artificial intelligence and technology can help with neurodegenerative diseases and disorders, especially in kids. Right now it has two parts: a research paper and something I'm building with my own hands.</p>
+        </div>
+        <ul class="why">
+          <li><b>Why I'm starting this</b>These diseases are hard to catch early and hard to treat, especially in children. I want to see whether AI can help spot them sooner.</li>
+          <li><b>How I'm going about it</b>Learn the science and the methods first, build small working things, then check whether they actually help.</li>
+          <li><b>Where it's headed</b>Grow it over the years, and if it works, share it with researchers and clinicians who can take it further.</li>
+        </ul>
+
+        <div class="pcards">
+          <!-- Research paper -->
+          <article class="pcard" id="paper">
+            <div class="chips"><span class="tag">Research paper</span><span class="tag sage" id="paperStatus"></span></div>
+            <h4 id="paperTitle"></h4>
+            <p>4H leukodystrophy (also called POLR3-related leukodystrophy) is a rare inherited disease where a child's brain doesn't build enough myelin, the coating that helps neurons send signals quickly. Diagnosing it depends on an expert reading the brain MRI, plus genetic testing. My paper looks at how it's diagnosed today, where that process breaks down, and what AI has already managed with the small datasets rare diseases have.</p>
+            <div class="stats">
+              <div class="stat"><b>~10 years</b><span>how long many children with leukodystrophies wait for a definitive diagnosis</span></div>
+              <div class="stat"><b>0</b><span>AI studies built around 4H alone that I found in my searches</span></div>
+              <div class="stat"><b>~1 in 5,000</b><span>children affected by leukodystrophies as a group (estimates range 1 in 4,700 to 7,000)</span></div>
+            </div>
+            <div class="minihead">The tool I'm proposing: a second reader</div>
+            <ol class="pipe">
+              <li><span class="n">1</span><div><b>Scan + age</b><small>T1, T2 and FLAIR MRI</small></div></li>
+              <li><span class="n">2</span><div><b>Clean up</b><small>so different scanners look comparable</small></div></li>
+              <li><span class="n">3</span><div><b>Measure</b><small>against kids the same age</small></div></li>
+              <li><span class="n">4</span><div><b>Rank</b><small>4H vs. look-alike disorders</small></div></li>
+              <li><span class="n">5</span><div><b>Explain</b><small>heatmaps and the numbers</small></div></li>
+              <li><span class="n"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.5-9.1C.9 8.9 2.5 5 6 5c2 0 3.4 1 4 2.2.6-1.2 2-2.2 4-2.2 3.5 0 5.1 3.9 3.5 6.9C19 16.4 12 21 12 21z" fill="currentColor"/></svg></span><div><b>Doctor decides</b><small>never a diagnosis on its own</small></div></li>
+            </ol>
+            <div class="minihead">How it should be tested</div>
+            <div class="chips" id="paperTests"></div>
+            <div class="callout"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg><span>This is a literature review plus a proposal, so no patient data. It also covers the ethics: privacy for families, bias in who gets diagnosed, and making sure doctors don't lean on the tool too much.</span></div>
+          </article>
+
+          <!-- Robotic hand -->
+          <article class="pcard" id="hand">
+            <div class="chips"><span class="tag">Build project</span><span class="tag sage" id="handStatus"></span></div>
+            <h4>A muscle-controlled robotic hand</h4>
+            <p>When you clench your fist, your forearm muscles give off tiny electrical signals. A sensor on the skin can read them (that's called EMG), and I'm building a hand that turns those signals into finger movement. It's the same basic idea behind myoelectric prosthetics, which read a person's muscles to control an artificial hand.</p>
+            <div class="handdemo" id="handdemo">
+              <svg class="handsvg" id="handsvg" viewBox="0 0 200 230" role="img" aria-label="Cartoon robotic hand that closes as the clench slider goes up">
+                <g stroke="#DDA9A3" stroke-width="3" fill="#FCEAE4">
+                  <g class="fg"><rect x="52" y="44" width="22" height="78" rx="11"/><rect x="56" y="48" width="14" height="12" rx="6" fill="#F4C9C4" stroke="none"/></g>
+                  <g class="fg"><rect x="78" y="30" width="22" height="92" rx="11"/><rect x="82" y="34" width="14" height="12" rx="6" fill="#F4C9C4" stroke="none"/></g>
+                  <g class="fg"><rect x="104" y="38" width="22" height="84" rx="11"/><rect x="108" y="42" width="14" height="12" rx="6" fill="#F4C9C4" stroke="none"/></g>
+                  <g class="fg"><rect x="130" y="58" width="20" height="64" rx="10"/><rect x="133" y="62" width="14" height="11" rx="5.5" fill="#F4C9C4" stroke="none"/></g>
+                  <g class="thumb"><rect x="24" y="96" width="22" height="62" rx="11" transform="rotate(-30 35 158)"/></g>
+                  <rect x="44" y="100" width="112" height="90" rx="34"/>
+                  <rect x="70" y="186" width="60" height="44" rx="10"/>
+                </g>
+                <path class="heart" d="M100 160s-14-9-19-18c-3-6 0-14 7-14 4 0 7 2 8 4.5 1-2.5 4-4.5 8-4.5 7 0 10 8 7 14-5 9-19 18-19 18z" fill="#ECB7B3"/>
+                <rect x="80" y="198" width="40" height="20" rx="7" fill="#A4B8AC"/>
+                <circle class="led" cx="111" cy="208" r="4" fill="#FFFFFF"/>
+                <circle cx="89" cy="208" r="2.5" fill="#55705F"/><circle cx="98" cy="208" r="2.5" fill="#55705F"/>
+              </svg>
+              <div class="hctrl">
+                <svg class="emg" viewBox="0 0 260 56" preserveAspectRatio="none" aria-hidden="true"><polyline id="emgLine" points="0,28 260,28"/></svg>
+                <div class="readout"><span>Arduino reads: <b id="hRead">100</b></span><span>Hand: <b id="hState">open</b></span></div>
+                <label class="vh" for="squeeze">Clench strength</label>
+                <input class="range" id="squeeze" type="range" min="0" max="100" value="0">
+                <button class="btn sage hold" id="holdBtn" type="button">Hold to clench</button>
+              </div>
+            </div>
+            <div class="minihead">The coding side</div>
+            <p>A lot of this project is code. The hand runs on an Arduino, which is programmed in C++, and the hard part isn't moving a motor, it's making a messy muscle signal behave.</p>
+            <ul class="codegrid">
+              <li><b>Reading the signal</b>The Arduino checks my muscle about a hundred times a second and gets a number from 0 to 1023.</li>
+              <li><b>Smoothing the noise</b>Raw muscle signals are jumpy, so each new reading gets blended into the last ones to stop the fingers twitching.</li>
+              <li><b>Calibrating to me</b>When it switches on, it measures my relaxed arm and my hardest clench, then scales everything in between.</li>
+              <li><b>Tuning five fingers</b>Each finger gets its own open and closed angle, so I can adjust them one at a time.</li>
+            </ul>
+            <div class="codebubble"><span class="cmt">// the one line that stops the twitching</span><br>smoothed = <span class="num">0.9</span> * smoothed + <span class="num">0.1</span> * raw;</div>
+            <p class="muted">Next I want to bring in Python and machine learning, so the hand can recognize different gestures from the signal, like a pinch versus a full grip. That's where it connects back to AI in healthcare.</p>
+          </article>
+        </div>
+
+        <div class="minihead" style="margin-top:34px;position:relative">Project updates</div>
+        <ul class="log" id="log"></ul>
+        
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="band alt">
+    <div class="wrap">
+      <div class="sechead rv" data-reveal><div class="eyebrow">Research &amp; Projects</div><h2>Things I've worked on</h2>
+        <p class="lead">Research, technology and initiatives, grouped together. New entries are added as I go.</p></div>
+      <div id="projmount"></div>
+    </div>
+  </section>
+
+
+  <section id="sayhi" class="band">
+    <div class="wrap hi">
+      <div class="rv" data-reveal>
+        <svg class="env" id="env" viewBox="0 0 120 90" aria-hidden="true">
+          <rect x="6" y="20" width="108" height="66" rx="10" fill="#FCEFEA" stroke="#ECB7B3" stroke-width="3"/>
+          <g class="letter"><rect x="20" y="10" width="80" height="56" rx="6" fill="#fff" stroke="#DCE1DA" stroke-width="2"/><path d="M60 46s-9-6-12-11c-2-4 0-9 4.5-9 2.5 0 4.5 1.5 5 3 .7-1.5 2.5-3 5-3 4.5 0 6.5 5 4.5 9-3 5-12 11-12 11z" fill="#ECB7B3"/></g>
+          <path d="M6 30 L60 64 L114 30 V78 a8 8 0 0 1-8 8 H14 a8 8 0 0 1-8-8 Z" fill="#F4DDD5" stroke="#ECB7B3" stroke-width="3" stroke-linejoin="round"/>
+          <path class="flap" d="M8 22 L60 54 L112 22" fill="#F4DDD5" stroke="#ECB7B3" stroke-width="3" stroke-linejoin="round"/>
+        </svg>
+        <div class="eyebrow">Say Hi</div><h2 style="margin:14px 0 18px">Let's connect!</h2>
+        <p class="lead">I'm looking for research and internship opportunities in healthcare and AI. If you're working on something in this space, I'd love to hear about it.</p></div>
+      <div class="links rv" data-reveal id="hilinks"></div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= CREATIVE SIDE ================= -->
+<div id="creative" hidden>
+
+  <section id="welcome" class="band" style="padding-top:clamp(40px,6vw,80px)">
+    <div class="wrap welcome">
+      <div class="rv" data-reveal>
+        <span class="sticker">my creative side</span>
+        <h1>where it all <span>started</span></h1>
+        <p class="lead">Art is where it all started for me. Making things by hand taught me how to take an idea and turn it into something real, and that's what pulled me into building bigger things, like my robotic hand. I just really love making and building, whatever it is.</p>
+        <div class="cta" style="margin-top:28px">
+          <button class="btn" data-go="boothbox">Open the photobooth</button>
+          <button class="btn sage" data-go="ani-krafts">Visit Ani Krafts</button>
+        </div>
+      </div>
+      <div class="collage rv" data-reveal id="collage" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section id="ani-krafts" class="band alt">
+    <div class="wrap">
+      <div class="brandbox">
+        <div class="rv" data-reveal>
+          <div class="hand">handmade, with love</div>
+          <h2 style="margin:6px 0 18px">Ani Krafts</h2>
+          <p class="lead">My handmade business. I make bracelets and explosion boxes, each one put together by hand. I've been making crafts for over 10 years, and in 2021 I turned it into an official business.</p>
+          <div class="prods">
+            <div class="prod"><span class="icon rose"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="12" rx="8" ry="9"/><circle cx="12" cy="3.5" r="1.4" fill="currentColor"/><circle cx="19.2" cy="8" r="1.4" fill="currentColor"/><circle cx="19.2" cy="16" r="1.4" fill="currentColor"/><circle cx="12" cy="20.5" r="1.4" fill="currentColor"/><circle cx="4.8" cy="16" r="1.4" fill="currentColor"/><circle cx="4.8" cy="8" r="1.4" fill="currentColor"/></svg></span><h3>Bracelets</h3><p class="muted">Handmade and made to wear.</p></div>
+            <div class="prod"><span class="icon"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 9h18v4H3zM5 13h14v8H5zM12 9v12M12 9c-2-4-6-4-5-1 .5 1.5 3 1 5 1zM12 9c2-4 6-4 5-1-.5 1.5-3 1-5 1z"/></svg></span><h3>Explosion boxes</h3><p class="muted">A box that opens into a layered keepsake.</p></div>
+          </div>
+          <a class="btn" id="igbtn" target="_blank" rel="noopener">@ani.krafts on Instagram
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+        <div class="biz rv" data-reveal>
+          <span class="tape"></span>
+          <span class="hand">my journey as a young entrepreneur</span>
+          <h3>Running it all myself</h3>
+          <p>I've always dreamed of having my own business, and Ani Krafts is the start of it. I run the whole thing on my own, from making every piece to handling the sales, keeping track of the finances and doing all the marketing.</p>
+          <ul class="bizchips">
+            <li><span class="icon rose"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.2 5.4L20 9l-4.4 3.8L17 19l-5-3.2L7 19l1.4-6.2L4 9l5.8-.6z"/></svg></span>Making</li>
+            <li><span class="icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h18l-2 11H5z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg></span>Sales</li>
+            <li><span class="icon mist"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M14.5 9.5c-.5-1-1.5-1.5-2.5-1.5-1.5 0-2.5.8-2.5 2s1 1.7 2.5 2 2.5.8 2.5 2-1 2-2.5 2c-1 0-2-.5-2.5-1.5M12 6.5v1.5M12 16v1.5"/></svg></span>Finances</li>
+            <li><span class="icon rose"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1zM16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg></span>Marketing</li>
+          </ul>
+          <p class="bizdream"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.5-9.1C.9 8.9 2.5 5 6 5c2 0 3.4 1 4 2.2.6-1.2 2-2.2 4-2.2 3.5 0 5.1 3.9 3.5 6.9C19 16.4 12 21 12 21z" fill="#ECB7B3"/></svg>Everything I'm learning here is practice for the bigger dream: starting my own healthcare AI business one day.</p>
+        </div>
+      </div>
+
+      <figure class="market rv" data-reveal>
+        <div class="pol" style="--r:-1deg"><span class="tape"></span><div id="marketImg"></div><figcaption id="marketCap"></figcaption></div>
+      </figure>
+
+      <div class="booth rv" data-reveal id="boothbox">
+        <span class="deco spin" style="right:5%;top:6%" data-flower="54,#ECB7B3"></span>
+        <span class="deco floaty" style="left:4%;bottom:10%" data-flower="40,#A4B8AC"></span>
+        <span class="hand">swipe, tap a little photo, or use the arrows</span>
+        <h3>The Explosion Box Photobooth</h3>
+        <div class="bstage">
+          <figure class="pol bframe"><span class="tape sage"></span>
+            <div class="bview" id="booth" tabindex="0" role="group" aria-roledescription="carousel" aria-label="Explosion box photos. Use the left and right arrow keys to browse.">
+              <div class="btrack" id="btrack"></div>
+            </div>
+            <figcaption class="bcap" id="bcap" aria-live="polite"></figcaption>
+            <div class="bprog" aria-hidden="true"><span id="bprog"></span></div>
+          </figure>
+        </div>
+        <div class="ctrl">
+          <button class="arrow" id="bprev" aria-label="Previous photo"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+          <div class="count" id="bcount"></div>
+          <button class="arrow" id="bnext" aria-label="Next photo"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+          <button class="arrow small" id="bplay" aria-label="Pause slideshow"></button>
+        </div>
+        <div class="thumbs" id="thumbs" role="group" aria-label="Choose a photo"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="journey" class="band">
+    <div class="wrap">
+      <div class="sechead rv" data-reveal><span class="hand">milestones, big and small</span><h2>My Journey</h2></div>
+      <div class="jr" id="jr"></div>
+    </div>
+  </section>
+
+  <section id="guestbook" class="band alt">
+    <div class="wrap">
+      <div class="board rv" data-reveal>
+        <span class="pin" style="left:12%"></span><span class="pin" style="left:88%"></span>
+        <span class="hand">leave a little note</span>
+        <h2 style="margin:6px 0 14px">Guestbook</h2>
+        <p class="lead">Share something with me: a hello, a favourite song, a thought, anything at all. I'd love to hear it.</p>
+        <div class="nts" id="notes"></div>
+      </div>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer>
+  <div class="garden" id="garden" aria-hidden="true"></div>
+  <div class="wrap footin">
+    <span>© 2026 Anika · planted with love in London, Ontario</span>
+    <span id="foot-sw"></span>
+  </div>
+</footer>
+<button class="totop" id="totop" aria-label="Back to top"><svg aria-hidden="true" width="30" height="30" viewBox="-20 -20 40 40"><g fill="#ECB7B3"><ellipse cy="-9" rx="7" ry="9"/><ellipse cy="-9" rx="7" ry="9" transform="rotate(72)"/><ellipse cy="-9" rx="7" ry="9" transform="rotate(144)"/><ellipse cy="-9" rx="7" ry="9" transform="rotate(216)"/><ellipse cy="-9" rx="7" ry="9" transform="rotate(288)"/></g><path d="M0 5V-5M-4-1l4-4 4 4" stroke="#474A52" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+
+<script>
+/* ============ CONTENT: edit everything you want to change here ============ */
+const CONTENT = {
+  email: "ashar859@uwo.ca",
+  linkedin: "https://www.linkedin.com/in/anika016",
+  instagram: "https://www.instagram.com/ani.krafts",           // business account
+  instagramPersonal: "https://www.instagram.com/anikaa.016",   // personal account
+
+  learning: [
+    "Building my muscle-controlled robotic hand",
+    "Coding in multiple languages, like C++ and Python",
+    "How brain MRI is read, and how AI can measure it"
+  ],
+  ideas: [
+    "Teach my robotic hand to recognize different gestures with AI",
+    "Work with a lab that studies leukodystrophies"
+  ],
+
+  paper: {
+    title: "AI for Early Detection of 4H Leukodystrophy on Pediatric MRI",
+    status: "2026",
+    tests: ["Split data by patient, not by slice", "Test on another hospital's scans", "Report unusual cases separately", "Compare against real doctors"]
+  },
+  hand: { status: "Started July 2026" },
+
+  // Newest first
+  updates: [
+    {when:"2026", text:"Wrote my research paper on AI for early detection of 4H leukodystrophy."},
+    {when:"July 2026", text:"Started planning my muscle-controlled robotic hand."}
+  ],
+
+  // Categories: research | innovation | leadership. Add an object to add a card.
+  // wide:true makes a card span the full row; img adds a photo beside it.
+  projects: [
+    {cat:"research", title:"AI for Early Detection of 4H Leukodystrophy on Pediatric MRI", desc:"A literature review and proposal for an explainable AI second reader that could help doctors recognize 4H leukodystrophy sooner on kids' brain MRI.", role:"Author", dates:"2026", status:"2026", go:"paper", goLabel:"Read about it"},
+    {cat:"research", title:"A Comprehensive Review of Metachromatic Leukodystrophy", desc:"My first research paper, written with a team of six. A literature review of about 20 sources on metachromatic leukodystrophy (MLD), a rare inherited disease where a fat called sulfatide builds up and breaks down the myelin around nerves. It covers the genetics, history, effects on the brain, diagnosis, treatments like gene therapy, and the ethics around them.", role:"Co-author", dates:"2024", status:"Group paper"},
+    {cat:"innovation", title:"Muscle-controlled robotic hand", desc:"A hand that opens and closes when I clench my forearm, using an EMG muscle sensor, an Arduino programmed in C++ and five servos.", role:"Builder", dates:"July 2026 to present", status:"In progress", go:"hand", goLabel:"See how it works"},
+    {cat:"innovation", title:"AI × Healthcare", desc:"The bigger initiative both of my current projects belong to: using AI and technology to help with neurodegenerative diseases and disorders, especially in kids.", dates:"2026 to present", status:"Ongoing", go:"ai-healthcare", goLabel:"See the initiative"},
+    {cat:"leadership", wide:true, img:"photos/market.jpg", title:"Ani Krafts", desc:"My handmade business, making bracelets and explosion boxes. I've been crafting for over 10 years and made it official in 2021. I run every part of it myself, from making each piece to sales, finances and marketing.", role:"Founder and maker", dates:"2021 to present", status:"Active", href:"https://www.instagram.com/ani.krafts", linkLabel:"@ani.krafts on Instagram"}
+  ],
+  categories: {
+    research:{label:"Research & Publications", note:"Papers and research experience"},
+    innovation:{label:"Innovation & Technology", note:"AI × Healthcare, prototypes and technology projects"},
+    leadership:{label:"Leadership & Initiatives", note:"Entrepreneurship and notable projects"}
+  },
+
+  // Explosion box photos (file paths in the photos folder)
+  boxPhotos: [
+    {src:"photos/box-1.jpg", caption:"Teal flowers and “Bonjour mon amour”"},
+    {src:"photos/box-2.jpg", caption:"Pink polka dots, butterflies and a “Bee mine” panel"},
+    {src:"photos/box-7.jpg", caption:"Purple butterflies"},
+    {src:"photos/box-3.jpg", caption:"Green and gold florals"},
+    {src:"photos/box-6.jpg", caption:"Pink blooms and envelopes"},
+    {src:"photos/box-4.jpg", caption:"Black, kraft and white flowers"},
+    {src:"photos/box-5.jpg", caption:"Blue florals"}
+  ],
+  boothSeconds: 5,      // how long each photo shows before sliding to the next
+
+  market: {src:"photos/market.jpg", caption:"Ani Krafts at my summer market"},
+  welcomePhotos: [
+    {src:"photos/box-1.jpg", label:"Explosion box"},
+    {src:"photos/box-7.jpg", label:"Explosion box"},
+    {src:"photos/box-2.jpg", label:"Explosion box"}
+  ],
+
+  journey: [
+    {when:"About 13 years ago", title:"Started dancing", more:"Giddha and Bhangra, and I've been dancing ever since."},
+    {when:"Over 10 years ago", title:"Started making crafts", more:"Bracelets, explosion boxes and more, long before it was a business."},
+    {when:"2021", title:"Ani Krafts became official", more:"After years of crafting, I turned it into an official business that I run all by myself."},
+    {when:"2024", title:"My first research paper", more:"A group review of metachromatic leukodystrophy, written with five teammates."},
+    {when:"July 2026", title:"Started building a robotic hand", more:"One that opens and closes when I clench my forearm muscle."},
+    {when:"2026", title:"Started Medical Sciences at Western", more:"First year: biology, chemistry, calculus, physics and psychology."},
+    {when:"2026", title:"Wrote my 4H leukodystrophy paper", more:"On how AI could help catch 4H leukodystrophy earlier on kids' brain MRIs."},
+    {when:"Someday", title:"My own healthcare AI business", more:"Take everything I've learned from Ani Krafts and AI × Healthcare and build something that helps kids.", goal:true}
+  ]
+};
+
+/* ============ Helpers ============ */
+const $ = (s, r=document) => r.querySelector(s);
+const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const isPH = s => /\[[^\]]+\]/.test(s);
+const phSpan = s => isPH(s) ? `<span class="ph-text">${esc(s)}</span>` : esc(s);
+const boxSvg = '<svg aria-hidden="true" width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M3 9h18v4H3zM5 13h14v8H5zM12 9v12M12 9c-2-4-6-4-5-1 .5 1.5 3 1 5 1zM12 9c2-4 6-4 5-1-.5 1.5-3 1-5 1z"/></svg>';
+const arrowUR = '<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>';
+const camSvg = '<svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>';
+function img(src, label, alt, icon){ return src ? `<img class="fade" src="${esc(src)}" alt="${esc(alt||label)}" loading="lazy" decoding="async">` : `<div class="ph">${icon||camSvg}<span>${esc(label)}</span></div>`; }
+
+/* A five-petal flower. With bloom:true its petals pop open when it scrolls into view. */
+function flower(size=40, petal='#ECB7B3', center='#F6DFAE', bloom=true){
+  let p = '';
+  for(let i=0;i<5;i++) p += `<g transform="rotate(${i*72})"><ellipse class="pt" style="--i:${i}" cy="-9" rx="7" ry="9.5" fill="${petal}"/></g>`;
+  return `<svg class="${bloom?'bloom':''}" width="${size}" height="${size}" viewBox="-20 -20 40 40" aria-hidden="true">${p}<circle class="ctr" r="5.2" fill="${center}"/></svg>`;
+}
+const squig = '<svg class="squig" viewBox="0 0 150 14" aria-hidden="true"><path pathLength="1" d="M3 8 Q 12 1 21 8 T 39 8 T 57 8 T 75 8 T 93 8 T 111 8 T 129 8 T 147 8"/></svg>';
+
+/* ============ Scroll reveal (with stagger) ============ */
+const io = ('IntersectionObserver' in window && !reduce) ? new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }), {threshold:.12, rootMargin:'0px 0px -6% 0px'}) : null;
+function reveal(root=document){
+  $$('[data-reveal]', root).forEach(n => {
+    if(n.dataset.rv) return; n.dataset.rv = '1';
+    if(!io){ n.classList.add('in'); return; }
+    const sibs = n.parentElement ? Array.from(n.parentElement.children).filter(c => c.hasAttribute('data-reveal')) : [];
+    n.style.setProperty('--d', Math.min(Math.max(0, sibs.indexOf(n)) * 100, 500) + 'ms');
+    n.classList.add('rv'); io.observe(n);
+  });
+}
+document.addEventListener('load', e => { if(e.target.tagName === 'IMG') e.target.classList.add('loaded'); }, true);
+function markLoaded(root=document){ $$('img.fade', root).forEach(i => { if(i.complete && i.naturalWidth) i.classList.add('loaded'); }); }
+
+/* ============ Decorations ============ */
+function decorate(){
+  const nm = $('#heroName'); const word = nm.textContent;
+  nm.setAttribute('aria-label', word);
+  nm.innerHTML = [...word].map((c,i) => `<span aria-hidden="true" style="--i:${i}">${esc(c)}</span>`).join('');
+  const cols = ['#ECB7B3','#A4B8AC'];
+  $$('.eyebrow').forEach((e,i) => e.insertAdjacentHTML('afterbegin', flower(20, cols[i%2], '#F6DFAE')));
+  $$('.sechead h2').forEach(h => h.insertAdjacentHTML('afterend', squig));
+  $$('[data-flower]').forEach(el => { const [sz,c] = el.dataset.flower.split(','); el.innerHTML = flower(+sz, c, '#F6DFAE'); el.querySelector('svg').classList.add('open'); });
+  const pc = ['#F4DDD5','#ECB7B3','#DCE1DA','#F4DDD5'];
+  $('#petals').innerHTML = Array.from({length:12}, (_,i) => `<i style="--x:${(i*8.3+3)%100}%;--s:${10+(i*7)%10}px;--c:${pc[i%4]};--t:${12+(i*3)%9}s;--dl:${-(i*1.7)}s"></i>`).join('');
+  const gc = ['#ECB7B3','#A4B8AC','#F4DDD5','#ECB7B3','#DCE1DA'];
+  $('#garden').innerHTML = Array.from({length:16}, (_,i) => { const h = 22 + (i*13)%34; return `<span class="fw" style="--t:${4+(i%4)}s;--dl:${-(i*.6)}s">${flower(24+(i%3)*6, gc[i%5], '#F6DFAE', false)}<span class="st" style="height:${h}px"></span></span>`; }).join('');
+}
+
+/* ============ Money plant: grows with scroll, like a progress bar ============ */
+const V = {g:0, target:0, bonus:0, leaves:[], raf:0};
+const LEAF = 'M0 2 C-4 -1 -10 2 -10 9 C-10 16 -4 20 0 25 C4 20 10 16 10 9 C10 2 4 -1 0 2Z';
+function buildVine(){
+  const top = $('#top'), svg = $('#vine'), pot = $('#pot');
+  const W = top.clientWidth; const hb = top.getBoundingClientRect(), pb = pot.getBoundingClientRect();
+  const x0 = pb.left - hb.left + pb.width/2, y0 = pb.top - hb.top + 16, base = 12 + (pb.top - hb.top - 30);
+  svg.setAttribute('viewBox', `0 0 ${W} 64`);
+  const yAt = x => base + 4*Math.sin((x - x0)/34);
+  let d = `M${x0} ${y0} C${x0} ${y0-10} ${x0+8} ${base} ${x0+26} ${yAt(x0+26)}`;
+  for(let x = x0+32; x <= W-8; x += 6) d += ` L${x.toFixed(1)} ${yAt(x).toFixed(1)}`;
+  $('#vineStem').setAttribute('d', d);
+  const span = Math.max(1, W - 8 - x0);
+  const fills = ['#8EA997','#A4B8AC','#759380'];
+  let html = '', i = 0;
+  for(let x = x0+44; x < W-14; x += 30 + (i%3)*7, i++){
+    const y = yAt(x), t = (x - x0)/span;
+    if(i % 7 === 4){
+      html += `<g transform="translate(${x.toFixed(1)} ${(y+2).toFixed(1)})"><g class="lpop" data-t="${t.toFixed(3)}"><g transform="scale(.42)">${flower(40,'#ECB7B3','#F6DFAE',false).replace(/^<svg[^>]*>|<\/svg>$/g,'')}</g></g></g>`;
+      continue;
+    }
+    const ang = (i%2 ? 28 : -28) + (i%3-1)*8, sc = .62 + (i%4)*.08;
+    html += `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${ang}) scale(${sc})"><g class="lpop" data-t="${t.toFixed(3)}"><g class="lsway" style="--dl:${-(i*.37).toFixed(2)}s"><path d="${LEAF}" fill="${fills[i%3]}"/><path d="M0 3V20" stroke="#ffffff" stroke-opacity=".55" stroke-width="1.4" stroke-linecap="round"/></g></g></g>`;
+  }
+  $('#vineLeaves').innerHTML = html;
+  V.leaves = $$('#vineLeaves .lpop').map(el => ({el, t:+el.dataset.t}));
+  drawVine(true);
+}
+function drawVine(force){
+  $('#vineStem').style.strokeDashoffset = (1 - V.g).toFixed(4);
+  V.leaves.forEach(l => { const on = l.t <= V.g + .003; if(force || on !== l.on){ l.on = on; l.el.classList.toggle('on', on); } });
+}
+function animateVine(){
+  if(V.raf) return;
+  V.raf = requestAnimationFrame(function step(){
+    V.bonus *= .985;                                   // watering boost fades back
+    if(V.bonus < .002) V.bonus = 0;
+    const goal = Math.min(1, V.target + V.bonus);
+    V.g += (goal - V.g) * .12;
+    if(Math.abs(goal - V.g) < .001) V.g = goal;
+    drawVine();
+    V.raf = (V.g === goal && V.bonus === 0) ? 0 : requestAnimationFrame(step);
+  });
+}
+function setVineProgress(p){
+  V.target = .05 + .95 * Math.min(1, Math.max(0, p));   // reaches the right edge at the bottom of the page
+  if(reduce){ V.g = Math.min(1, V.target + V.bonus); drawVine(); return; }
+  animateVine();
+}
+const potLines = ["thank you!", "ahh, refreshing", "growing!", "more sun please", "you're sweet", "i feel so loved"];
+let waters = 0, bubbleT;
+function waterPlant(){
+  const pot = $('#pot'), pb = pot.getBoundingClientRect();
+  pot.classList.remove('squish'); void pot.offsetWidth; pot.classList.add('squish');
+  if(!reduce) for(let i=0;i<3;i++) setTimeout(() => {
+    const d = document.createElement('span'); d.className = 'drop';
+    d.style.left = (pb.left + pb.width/2 - 4 + (i-1)*8) + 'px'; d.style.top = (pb.top - 4) + 'px';
+    document.body.appendChild(d); setTimeout(() => d.remove(), 800);
+  }, i*120);
+  const vine = $('#vine'); vine.classList.add('happy'); setTimeout(() => vine.classList.remove('happy'), 1600);
+  V.bonus = Math.min(.25, V.bonus + .12); reduce ? drawVine() : animateVine();
+  const b = $('#potBubble'); b.textContent = potLines[waters++ % potLines.length];
+  b.classList.add('show'); clearTimeout(bubbleT); bubbleT = setTimeout(() => b.classList.remove('show'), 1800);
+}
+
+/* ============ Click a flower into bloom ============ */
+document.addEventListener('pointerdown', e => {
+  if(reduce || e.button !== 0) return;
+  if(e.target.closest('a,button,input,label,summary,select,textarea,.booth,.handdemo,header,.codebubble')) return;
+  const cols = ['#ECB7B3','#A4B8AC','#F4DDD5','#DCE1DA'];
+  const p = document.createElement('span'); p.className = 'pop';
+  p.style.left = e.clientX + 'px'; p.style.top = e.clientY + 'px';
+  p.innerHTML = flower(26 + Math.random()*14, cols[Math.floor(Math.random()*4)], '#F6DFAE', false);
+  document.body.appendChild(p); setTimeout(() => p.remove(), 1000);
+});
+
+/* ============ Academic renders ============ */
+function renderLearn(){
+  const li = x => `<li class="real">${esc(x)}</li>`;
+  $('#learnNow').innerHTML = CONTENT.learning.map(li).join('');
+  $('#learnNext').innerHTML = CONTENT.ideas.map(li).join('');
+}
+function renderAI(){
+  const P = CONTENT.paper;
+  $('#paperTitle').textContent = P.title;
+  $('#paperStatus').textContent = P.status;
+  $('#paperTests').innerHTML = P.tests.map(t => `<span class="tag sage">${esc(t)}</span>`).join('');
+  $('#handStatus').textContent = CONTENT.hand.status;
+  $('#log').innerHTML = CONTENT.updates.map(u => `<li><time>${esc(u.when)}</time><span>${esc(u.text)}</span></li>`).join('');
+}
+function renderProjects(){
+  const m = $('#projmount'); let html = '';
+  for(const key of Object.keys(CONTENT.categories)){
+    const c = CONTENT.categories[key];
+    const items = CONTENT.projects.filter(p => p.cat === key);
+    if(!items.length) continue;
+    html += `<div class="cat" data-reveal><h3>${esc(c.label)} <small>${esc(c.note)}</small></h3><div class="grid g2">` +
+      items.map(p => {
+        const meta = `<div class="meta">${p.role?`<span><b>Role</b> ${esc(p.role)}</span>`:''}${p.dates?`<span><b>Dates</b> ${esc(p.dates)}</span>`:''}</div>`;
+        const link = p.href ? `<a class="more" href="${esc(p.href)}" target="_blank" rel="noopener">${esc(p.linkLabel||'Learn more')} ${arrowUR}</a>` : p.go ? `<a class="more" href="#academic" data-go="${esc(p.go)}">${esc(p.goLabel||'Learn more')} ${arrowUR}</a>` : '';
+        const body = `<span class="tag ${key==='innovation'?'sage':''}">${esc(p.status)}</span><h3>${esc(p.title)}</h3><p class="muted">${esc(p.desc)}</p>${meta}${link}`;
+        return p.wide
+          ? `<article class="card proj wide ${key}"><div class="ptext">${body}</div>${p.img?`<div class="pimg"><img class="fade" src="${esc(p.img)}" alt="${esc(p.title)}" loading="lazy"></div>`:''}</article>`
+          : `<article class="card proj ${key}">${body}</article>`;
+      }).join('') + `</div></div>`;
+  }
+  m.innerHTML = html;
+  reveal(m);
+}
+function renderLinks(){
+  const C = CONTENT;
+  $('#hilinks').innerHTML =
+    `<div class="lk"><div><b>Email</b><span class="v" id="em-a">${esc(C.email)}</span></div><button class="copy" data-copy="${esc(C.email)}" data-sel="em-a">Copy</button></div>` +
+    `<a class="lk" href="${esc(C.linkedin)}" target="_blank" rel="noopener"><div><b>LinkedIn</b><span class="v">linkedin.com/in/anika016</span></div>${arrowUR}</a>` +
+    `<a class="lk" href="${esc(C.instagramPersonal)}" target="_blank" rel="noopener"><div><b>Instagram, personal</b><span class="v">@anikaa.016</span></div>${arrowUR}</a>` +
+    `<a class="lk" href="${esc(C.instagram)}" target="_blank" rel="noopener"><div><b>Instagram, my handmade business</b><span class="v">@ani.krafts</span></div>${arrowUR}</a>`;
+}
+
+/* ============ Robotic hand demo ============ */
+function initHand(){
+  const svg = $('#handsvg'), range = $('#squeeze'), hold = $('#holdBtn'), line = $('#emgLine');
+  const H = {lvl:0, target:0, holding:false, raf:0, visible:false};
+  const apply = () => {
+    const c = H.lvl/100;
+    svg.style.setProperty('--c', c.toFixed(3));
+    const reading = Math.round(100 + H.lvl*5.1 + (Math.random()-.5)*12);
+    $('#hRead').textContent = Math.max(0, reading);
+    $('#hState').textContent = H.lvl < 15 ? 'open' : H.lvl < 70 ? 'halfway' : 'closed';
+    if(document.activeElement !== range) range.value = Math.round(H.lvl);
+  };
+  const loop = () => {
+    if(H.holding) H.target = 100;
+    H.lvl += (H.target - H.lvl) * .14;
+    if(Math.abs(H.target - H.lvl) < .3) H.lvl = H.target;
+    apply();
+    H.raf = (H.lvl !== H.target || H.holding) ? requestAnimationFrame(loop) : 0;
+  };
+  const kick = () => { if(!H.raf) H.raf = requestAnimationFrame(loop); };
+  range.addEventListener('input', () => { H.holding = false; H.target = +range.value; if(reduce){ H.lvl = H.target; apply(); } else kick(); });
+  const down = e => { e.preventDefault(); H.holding = true; hold.textContent = 'Clenching…'; kick(); };
+  const up = () => { if(!H.holding) return; H.holding = false; H.target = 0; hold.textContent = 'Hold to clench'; kick(); };
+  hold.addEventListener('pointerdown', down);
+  ['pointerup','pointerleave','pointercancel'].forEach(ev => hold.addEventListener(ev, up));
+  hold.addEventListener('keydown', e => { if((e.key===' '||e.key==='Enter') && !e.repeat) down(e); });
+  hold.addEventListener('keyup', e => { if(e.key===' '||e.key==='Enter') up(); });
+  // the squiggly EMG line, only animated while visible
+  const draw = () => {
+    const amp = 1.5 + H.lvl*.24; let pts = '';
+    for(let i=0;i<=52;i++){ const spike = Math.random() < .15 ? 1.8 : 1; pts += `${(i*5)},${(28 + (Math.random()-.5)*2*amp*spike).toFixed(1)} `; }
+    line.setAttribute('points', pts);
+  };
+  let timer = 0;
+  const vis = new IntersectionObserver(es => es.forEach(e => {
+    if(e.isIntersecting && !timer && !reduce) timer = setInterval(draw, 80);
+    if(!e.isIntersecting && timer){ clearInterval(timer); timer = 0; }
+  }));
+  vis.observe($('#handdemo'));
+  draw(); apply();
+}
+
+/* ============ Creative renders ============ */
+function renderCollage(){
+  $('#collage').innerHTML = CONTENT.welcomePhotos.map((t,i) => `<figure class="pol"><span class="tape ${i%2?'sage':''}" style="--tr:${i%2?4:-5}deg"></span>${img(t.src, t.label, '')}</figure>`).join('') +
+    `<span class="deco floaty" style="right:4%;bottom:10%">${flower(54,'#ECB7B3','#F6DFAE',false)}</span>` +
+    `<span class="deco spin" style="left:-2%;bottom:24%">${flower(38,'#A4B8AC','#F6DFAE',false)}</span>` +
+    `<svg class="deco floaty" style="right:40%;top:-4%;animation-delay:-2s" width="40" height="40" viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.5-9.1C.9 8.9 2.5 5 6 5c2 0 3.4 1 4 2.2.6-1.2 2-2.2 4-2.2 3.5 0 5.1 3.9 3.5 6.9C19 16.4 12 21 12 21z" fill="#ECB7B3"/></svg>`;
+}
+
+/* Photobooth: a sliding track you can swipe, tap thumbnails on, or let play */
+const B = {i:0, n:0, playing:!reduce, hover:false, focus:false, onscreen:false, timer:0, dragX:null, dx:0};
+const playIcon = '<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>';
+const pauseIcon = '<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1.5"/><rect x="14" y="5" width="4" height="14" rx="1.5"/></svg>';
+function boothShow(i, animateCap=true){
+  const P = CONTENT.boxPhotos; B.i = (i + B.n) % B.n;
+  $('#btrack').style.transform = `translateX(${-B.i*100}%)`;
+  $$('#btrack .bslide').forEach((sl,k) => { sl.classList.toggle('cur', k===B.i); sl.setAttribute('aria-hidden', String(k!==B.i)); });
+  const cap = $('#bcap');
+  if(animateCap && !reduce){ cap.classList.add('swap'); setTimeout(() => { cap.textContent = P[B.i].caption; cap.classList.remove('swap'); }, 260); }
+  else cap.textContent = P[B.i].caption;
+  $('#bcount').textContent = String(B.i+1).padStart(2,'0') + ' / ' + String(B.n).padStart(2,'0');
+  $$('#thumbs .thumb').forEach((t,k) => t.setAttribute('aria-current', String(k===B.i)));
+  boothTimer();
+}
+function boothActive(){ return B.playing && !B.hover && !B.focus && B.onscreen && !document.hidden && B.dragX === null; }
+function boothTimer(){
+  clearTimeout(B.timer);
+  const bar = $('#bprog'), sec = CONTENT.boothSeconds || 5;
+  bar.classList.remove('run','paused'); void bar.offsetWidth;
+  if(!B.playing || reduce){ return; }
+  bar.style.setProperty('--dur', sec + 's'); bar.classList.add('run');
+  if(!boothActive()){ bar.classList.add('paused'); return; }
+  B.left = sec*1000; B.started = performance.now();
+  B.timer = setTimeout(() => boothShow(B.i + 1), B.left);
+}
+function boothPauseResume(){
+  const bar = $('#bprog');
+  if(!B.playing || reduce) return;
+  if(boothActive()){
+    if(bar.classList.contains('paused')){ bar.classList.remove('paused'); B.started = performance.now(); B.timer = setTimeout(() => boothShow(B.i + 1), B.left ?? 5000); }
+  } else if(!bar.classList.contains('paused')){
+    clearTimeout(B.timer); bar.classList.add('paused');
+    if(B.started) B.left = Math.max(400, (B.left ?? 5000) - (performance.now() - B.started));
+  }
+}
+function setPlayBtn(){ const b = $('#bplay'); b.innerHTML = B.playing ? pauseIcon : playIcon; b.setAttribute('aria-label', B.playing ? 'Pause slideshow' : 'Play slideshow'); }
+function initBooth(){
+  const P = CONTENT.boxPhotos; B.n = P.length;
+  $('#btrack').innerHTML = P.map((p,i) => `<figure class="bslide">${img(p.src, 'Explosion box photo ' + (i+1), 'Explosion box: ' + p.caption, boxSvg).replace('<img ', '<img draggable="false" ')}</figure>`).join('');
+  $('#thumbs').innerHTML = P.map((p,i) => `<button class="thumb" style="background-image:url('${esc(p.src)}');--tr:${[-4,3,-2,4,-3,2,-1][i%7]}deg" aria-label="Show photo ${i+1}: ${esc(p.caption)}"></button>`).join('');
+  $('#bprev').onclick = () => boothShow(B.i - 1);
+  $('#bnext').onclick = () => boothShow(B.i + 1);
+  $('#bplay').onclick = () => { B.playing = !B.playing; setPlayBtn(); boothTimer(); };
+  $$('#thumbs .thumb').forEach((t,k) => t.onclick = () => boothShow(k));
+  const view = $('#booth'), track = $('#btrack'), box = $('#boothbox');
+  view.addEventListener('keydown', e => { if(e.key==='ArrowLeft'){ e.preventDefault(); boothShow(B.i-1);} if(e.key==='ArrowRight'){ e.preventDefault(); boothShow(B.i+1);} });
+  // drag / swipe that follows your finger
+  view.addEventListener('pointerdown', e => { if(e.button !== 0) return; B.dragX = e.clientX; B.dx = 0; track.classList.add('drag'); view.classList.add('dragging'); view.setPointerCapture(e.pointerId); boothPauseResume(); });
+  view.addEventListener('pointermove', e => { if(B.dragX === null) return; B.dx = e.clientX - B.dragX; track.style.transform = `translateX(calc(${-B.i*100}% + ${B.dx}px))`; });
+  const end = () => { if(B.dragX === null) return; const dx = B.dx, w = view.clientWidth; B.dragX = null; track.classList.remove('drag'); view.classList.remove('dragging');
+    if(Math.abs(dx) > Math.min(70, w*.18)) boothShow(B.i + (dx < 0 ? 1 : -1)); else { track.style.transform = `translateX(${-B.i*100}%)`; boothPauseResume(); } };
+  view.addEventListener('pointerup', end); view.addEventListener('pointercancel', end);
+  // pause while hovered, focused, off screen or in a background tab
+  box.addEventListener('pointerenter', e => { if(e.pointerType === 'mouse'){ B.hover = true; boothPauseResume(); } });
+  box.addEventListener('pointerleave', () => { B.hover = false; boothPauseResume(); });
+  box.addEventListener('focusin', () => { B.focus = true; boothPauseResume(); });
+  box.addEventListener('focusout', () => { B.focus = false; boothPauseResume(); });
+  document.addEventListener('visibilitychange', boothPauseResume);
+  if('IntersectionObserver' in window) new IntersectionObserver(es => es.forEach(e => { B.onscreen = e.isIntersecting; boothPauseResume(); }), {threshold:.35}).observe(view);
+  setPlayBtn(); boothShow(0, false);
+}
+function renderJourney(){
+  const fc = ['#ECB7B3','#A4B8AC'];
+  $('#jr').innerHTML = CONTENT.journey.map((j,i) => `<details class="jd" data-reveal><summary><div class="yr">${esc(j.when)}</div><h3>${esc(j.title)}</h3><span class="jf">${flower(30, fc[i%2], '#F6DFAE', false)}</span></summary><p class="more ${j.goal?'goal':''}">${esc(j.more)}</p></details>`).join('');
+  reveal($('#jr'));
+}
+function renderNotes(){
+  const C = CONTENT;
+  $('#notes').innerHTML =
+    `<div class="nt" style="--r:-2deg"><span class="tape"></span><small>by email</small><h3>Write me a note</h3><span class="v" id="em-b">${esc(C.email)}</span><button class="copy" data-copy="${esc(C.email)}" data-sel="em-b">Copy email</button></div>` +
+    `<a class="nt" style="--r:1.5deg" href="${esc(C.instagramPersonal)}" target="_blank" rel="noopener"><span class="tape sage" style="--tr:4deg"></span><small>on Instagram</small><h3>Send a DM</h3><span class="v">@anikaa.016</span></a>` +
+    `<a class="nt" style="--r:-1deg" href="${esc(C.linkedin)}" target="_blank" rel="noopener"><span class="tape" style="--tr:-4deg"></span><small>say hello</small><h3>Connect on LinkedIn</h3><span class="v">linkedin.com/in/anika016</span></a>`;
+}
+function renderMarket(){
+  $('#marketImg').innerHTML = img(CONTENT.market.src, 'Summer market photo', CONTENT.market.caption);
+  $('#marketCap').textContent = CONTENT.market.caption;
+}
+
+/* ============ Routing, navigation, scroll ============ */
+const root = document.documentElement, stage = $('main');
+let world = null;
+const sections = w => $$('section', $('#'+w));
+function setWorld(w){
+  const swap = () => {
+    world = w; root.dataset.world = w;
+    $('#academic').hidden = w !== 'academic'; $('#creative').hidden = w !== 'creative';
+    $('#nav-academic').hidden = w !== 'academic'; $('#nav-creative').hidden = w !== 'creative';
+    const t = $('#toggle'); t.setAttribute('aria-checked', String(w === 'creative'));
+    t.setAttribute('aria-label', w === 'creative' ? 'Show the academic side' : 'Show the creative side');
+    $('#foot-sw').innerHTML = w === 'academic' ? '<a href="#creative">Visit the creative side →</a>' : '<a href="#academic">← Back to the academic side</a>';
+    window.scrollTo(0,0); onScroll(); markLoaded();
+  };
+  if(world === null || reduce){ swap(); return; }
+  if(document.startViewTransition){ document.startViewTransition(swap); return; }
+  stage.classList.add('leaving');
+  setTimeout(() => { swap(); stage.classList.remove('leaving'); stage.classList.add('entering'); setTimeout(() => stage.classList.remove('entering'), 620); }, 300);
+}
+function route(){
+  const w = location.hash === '#creative' ? 'creative' : 'academic';
+  if(w !== world) setWorld(w); else window.scrollTo({top:0, behavior: reduce ? 'auto' : 'smooth'});
+}
+addEventListener('hashchange', route);
+$('#toggle').addEventListener('click', () => { location.hash = world === 'creative' ? '#academic' : '#creative'; });
+
+function spy(){
+  if(!world) return;
+  const nav = $('#nav-' + world); let cur = null;
+  const ids = $$('.nl', nav).map(b => b.dataset.go);
+  ids.forEach(id => { const el = document.getElementById(id); if(el && el.getBoundingClientRect().top <= 190) cur = id; });
+  // the AI x Healthcare block sits inside Exploring; once past it, fall back to Exploring
+  if(world === 'academic' && cur === 'ai-healthcare' && $('#ai-healthcare').getBoundingClientRect().bottom < 190) cur = 'exploring';
+  if(world === 'creative' && cur === 'boothbox' && $('#boothbox').getBoundingClientRect().bottom < 190) cur = 'ani-krafts';
+  if(innerHeight + scrollY >= document.documentElement.scrollHeight - 4) cur = ids[ids.length-1];
+  const blob = $('.navblob', nav); let active = null;
+  $$('.nl', nav).forEach(b => { const on = b.dataset.go === cur; b.setAttribute('aria-current', String(on)); if(on) active = b; });
+  if(active){ blob.style.left = active.offsetLeft + 'px'; blob.style.width = active.offsetWidth + 'px'; blob.style.opacity = 1; }
+  else blob.style.opacity = 0;
+}
+const topEl = $('#top'), toTop = $('#totop');
+function onScroll(){
+  const y = scrollY, max = document.documentElement.scrollHeight - innerHeight;
+  topEl.classList.toggle('scrolled', y > 8);
+  toTop.classList.toggle('show', y > innerHeight * 1.2);
+  setVineProgress(max > 0 ? y / max : 0);
+  spy();
+}
+let tick = false;
+addEventListener('scroll', () => { if(tick) return; tick = true; requestAnimationFrame(() => { tick = false; onScroll(); }); }, {passive:true});
+let rz;
+addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { buildVine(); onScroll(); }, 150); }, {passive:true});
+toTop.addEventListener('click', () => window.scrollTo({top:0, behavior: reduce ? 'auto' : 'smooth'}));
+$('#pot').addEventListener('click', waterPlant);
+$('#env').addEventListener('click', e => e.currentTarget.classList.toggle('open'));
+
+document.addEventListener('click', e => {
+  const go = e.target.closest('[data-go]');
+  if(go){ const t = document.getElementById(go.dataset.go); if(t){ e.preventDefault(); t.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block:'start'}); } return; }
+  const c = e.target.closest('[data-copy]');
+  if(c){
+    const label = c.textContent;
+    const fallback = () => { const t = document.getElementById(c.dataset.sel); if(t){ const r = document.createRange(); r.selectNodeContents(t); const s = getSelection(); s.removeAllRanges(); s.addRange(r); } c.textContent = 'Press Ctrl/Cmd + C'; setTimeout(() => c.textContent = label, 2200); };
+    try { navigator.clipboard.writeText(c.dataset.copy).then(() => { c.textContent = 'Copied!'; setTimeout(() => c.textContent = label, 1600); }).catch(fallback); } catch(_){ fallback(); }
+  }
+});
+
+/* ============ Boot ============ */
+(function init(){
+  $('#igbtn').href = CONTENT.instagram;
+  decorate();
+  renderLearn(); renderAI(); renderProjects(); renderLinks();
+  renderCollage(); renderMarket(); initBooth(); renderJourney(); renderNotes();
+  initHand();
+  reveal();
+  buildVine();
+  route();
+  markLoaded();
+  if(document.fonts) document.fonts.ready.then(() => { buildVine(); onScroll(); });
+  addEventListener('load', () => { buildVine(); onScroll(); });
+})();
+</script>
+</body>
+</html>
